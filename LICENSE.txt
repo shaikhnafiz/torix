@@ -1,0 +1,41 @@
+ToriX - Forever Freeware & Brand Usage License
+Copyright (c) 2026 Shaikh Mohammad Nafiz
+
+1. 100% Ad-Free & Forever Free (Personal Archiving Purpose)
+ToriX is built as a completely ad-free and forever-free utility to make personal
+media archiving simple and accessible for everyone. Anyone may download, install,
+and use the official software at zero cost.
+
+2. Strictly Non-Commercial / No Selling
+Because ToriX is created as a free community utility, no one is permitted to sell,
+rent, charge fees for, or monetize the ToriX installer or software in any form.
+
+3. Free Redistribution Under Original Name & Brand
+You are welcome to freely share, mirror, or redistribute the unmodified official
+ToriX installer anywhere (websites, forums, software directories, or among friends),
+provided that:
+- It is distributed completely free of charge without ads, wrappers, or paywalls.
+- It retains the exact original "ToriX" name, branding, and credit to Shaikh
+  Mohammad Nafiz (https://github.com/shaikhnafiz/ToriX).
+
+4. Brand & UI Protection
+The ToriX name, logo, custom artwork, and user interface (UI/UX) design are
+created by Shaikh Mohammad Nafiz. Please do not copy, clone, or rebrand the
+ToriX name, logo, or visual design as your own product.
+
+5. Open-Source Engine Credits
+ToriX is a desktop user interface wrapper powered by open-source command-line
+utilities for media fetching and processing:
+- yt-dlp (The Unlicense / Public Domain) — https://github.com/yt-dlp/yt-dlp
+- FFmpeg (LGPL / GPL) — https://ffmpeg.org
+
+All core media extraction and conversion credits belong to the respective
+maintainers of yt-dlp and FFmpeg.
+
+6. Disclaimer
+This software is provided "as is", without warranty of any kind. The author is
+not responsible for any misuse or third-party platform policy changes.
+
+Developer: Shaikh Mohammad Nafiz
+GitHub: https://github.com/shaikhnafiz
+Official Releases: https://github.com/shaikhnafiz/ToriX

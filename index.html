@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToriX — Universal Media Downloader | 100% Ad-Free & Forever Free for Windows</title>
+  <meta name="description" content="ToriX is a clean, ad-free, high-speed desktop media downloader for Windows. Download 8K/4K videos, lossless FLAC/WAV audio, full playlists, high-res thumbnails, and clean scripts from 1,800+ sites with zero setup.">
+  <meta name="author" content="Shaikh Mohammad Nafiz">
+
+  <!-- OpenGraph / Social Sharing Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ToriX — Universal Media Downloader for Windows">
+  <meta property="og:description" content="Download 8K/4K videos, lossless audio, playlists, subtitles, and thumbnails with zero setup. 100% Ad-Free and Forever Free.">
+  <meta property="og:image" content="torix-images/ToriX_SingelVideo_Downloader_Page.png">
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="ToriX — Universal Media Downloader">
+  <meta property="twitter:description" content="Clean, ad-free, high-speed desktop media downloader for Windows.">
+  <meta property="twitter:image" content="torix-images/ToriX_SingelVideo_Downloader_Page.png">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="torix-branding/Torix_logo.svg">
+  <link rel="apple-touch-icon" href="torix-branding/Torix_Desktop_icon.svg">
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <!-- =========================================================================
+       Navigation Header (Full Width)
+       ========================================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="nav-container">
+      <!-- Brand Logo & Wordmark -->
+      <a href="#top" class="brand-link" aria-label="ToriX Home">
+        <img src="torix-branding/Torix_logo.svg" alt="ToriX Logo" class="brand-icon" width="38" height="42">
+        <img src="torix-branding/Wordmark_Torix.svg" alt="ToriX" class="brand-wordmark" width="105" height="32">
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#showcase" class="nav-link">Showcase</a></li>
+          <li><a href="#specs" class="nav-link">Specifications</a></li>
+          <li><a href="#license" class="nav-link">License</a></li>
+          <li><a href="#download" class="nav-link">Download</a></li>
+        </ul>
+      </nav>
+
+      <!-- Nav Actions: GitHub Stars & Download CTA -->
+      <div class="nav-actions">
+        <!-- Live GitHub Star Counter Button -->
+        <a href="https://github.com/shaikhnafiz/torix" target="_blank" rel="noopener noreferrer" class="github-star-btn" id="github-star-link" title="Star ToriX on GitHub">
+          <svg class="github-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+          <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+          </svg>
+          <span>Star</span>
+          <span class="github-star-count" id="github-star-count">...</span>
+        </a>
+
+        <!-- Header CTA Button (Triggers Fair Use Confirmation Modal) -->
+        <a href="https://github.com/shaikhnafiz/torix/releases/download/v1.0.0/ToriX-Setup-1.0.0.exe" class="nav-cta-btn" data-download-trigger="windows">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span>Get ToriX</span>
+        </a>
+          </svg>
+          <span>Get ToriX</span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =======================================================================
+         Hero Section (Full Width: #F4EFE8)
+         ======================================================================= -->
+    <section class="hero-section" id="hero">
+      <!-- Ambient Radial Glow -->
+      <div class="hero-ambient-glow" aria-hidden="true"></div>
+
+      <div class="container-fluid hero-content">
+        <!-- Main Headline -->
+        <h1 class="hero-headline">
+          Universal Media Archiving, <br>
+          <span class="text-gradient">Engineered for Perfection.</span>
+        </h1>
+
+        <!-- Subtitle & Value Proposition -->
+        <p class="hero-subtitle">
+          Download 8K/4K videos, studio-grade lossless audio, full playlists, high-resolution thumbnails, and clean transcript scripts from <strong>1,800+ sites</strong> with zero command-line configuration.
+        </p>
+
+        <!-- Platform Download Area -->
+        <div class="hero-cta-area">
+          <div class="hero-cta-buttons">
+            <!-- Primary Windows Download CTA (Triggers Fair Use Confirmation Modal) -->
+            <a href="https://github.com/shaikhnafiz/torix/releases/download/v1.0.0/ToriX-Setup-1.0.0.exe" class="btn-primary-windows" id="hero-download-btn" data-download-trigger="windows">
+              <!-- Windows Metro SVG Icon -->
+              <svg class="btn-icon-win" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-13.051-1.802"/>
+              </svg>
+              <span>Download for Windows</span>
+              <span class="btn-version-pill" id="hero-version-pill">v1.0.0</span>
+            </a>
+
+            <!-- macOS Coming Soon Pill -->
+            <div class="btn-macos-coming-soon" title="macOS / Apple Silicon support is currently in active development">
+              <!-- Apple SVG Icon -->
+              <svg class="apple-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.62-.75 1.04-1.8 0.92-2.85-.9.04-1.99.6-2.63 1.35-.57.65-1.07 1.72-.94 2.74 1 .08 2.03-.49 2.65-1.24z"/>
+              </svg>
+              <span>macOS Edition</span>
+              <span class="coming-soon-tag">Coming Soon</span>
+            </div>
+          </div>
+
+          <!-- Micro Metadata Under Buttons -->
+          <div class="hero-meta-details">
+            <span>Windows 10 / 11 (64-bit)</span>
+            <span class="dot-sep"></span>
+            <span>139.37 MB Installer</span>
+            <span class="dot-sep"></span>
+            <span>Bundled yt-dlp & FFmpeg</span>
+            <span class="dot-sep"></span>
+            <span>Zero CLI Needed</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dominant Enlarged Hero Screenshot (92vw / max 1380px) with 1.5px Edge-Crop -->
+      <div class="hero-visual-wrapper">
+        <div class="screenshot-frame">
+          <img src="torix-images/ToriX_SingelVideo_Downloader_Page.png" alt="ToriX Single Video Downloader Screenshot" width="1380" height="978">
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         Quick Highlights Ribbon
+         ======================================================================= -->
+    <div class="ribbon-section" aria-label="Key Highlights">
+      <div class="ribbon-card">
+        <!-- Stat 1 -->
+        <div class="ribbon-item">
+          <div class="ribbon-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="2" y1="12" x2="22" y2="12"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="ribbon-stat">1,800+</div>
+            <div class="ribbon-label">Platforms Supported</div>
+          </div>
+        </div>
+
+        <!-- Stat 2 -->
+        <div class="ribbon-item">
+          <div class="ribbon-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+              <line x1="8" y1="21" x2="16" y2="21"/>
+              <line x1="12" y1="17" x2="12" y2="21"/>
+            </svg>
+          </div>
+          <div>
+            <div class="ribbon-stat">8K / 4K</div>
+            <div class="ribbon-label">Ultra-HD Quality</div>
+          </div>
+        </div>
+
+        <!-- Stat 3 -->
+        <div class="ribbon-item">
+          <div class="ribbon-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24">
+              <path d="M9 18V5l12-2v13"/>
+              <circle cx="6" cy="18" r="3"/>
+              <circle cx="18" cy="16" r="3"/>
+            </svg>
+          </div>
+          <div>
+            <div class="ribbon-stat">Lossless</div>
+            <div class="ribbon-label">FLAC, WAV & 320k MP3</div>
+          </div>
+        </div>
+
+        <!-- Stat 4 -->
+        <div class="ribbon-item">
+          <div class="ribbon-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="ribbon-stat">0 Ads / 0 Cost</div>
+            <div class="ribbon-label">100% Freeware Utility</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =======================================================================
+         Features Section (Full Width: #FAF8F5)
+         ======================================================================= -->
+    <section class="section features-section" id="features">
+      <div class="container-fluid">
+        <div class="section-header">
+          <h2 class="section-title">Engineered for Complete Media Archiving</h2>
+          <p class="section-desc">
+            Everything you need for personal media archival packaged in a lightweight, Material-inspired desktop interface. No terminal setup, no third-party adware, and zero complications.
+          </p>
+        </div>
+
+        <!-- 8 Core Feature Cards with Pastel Diversity -->
+        <div class="features-grid">
+          <!-- Feature 1: Video (Teal / Emerald) -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper icon-teal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24">
+                <polygon points="23 7 16 12 23 17 23 7"/>
+                <rect x="1" y="5" width="15" height="14" rx="2" ry="2"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Best Quality Video</h3>
+            <p class="feature-desc">
+              Download in crisp 8K (4320p), 4K (2160p), 2K (1440p), 1080p Full HD, 720p HD, and data-saver profiles with intelligent resolution fallback.
+            </p>
+          </div>
+
+          <!-- Feature 2: High Speed Engine (Warm Coral) -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper icon-coral">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">High-Speed Engine</h3>
+            <p class="feature-desc">
+              Multi-threaded downloads powered by bundled, pre-configured <code>yt-dlp</code> and <code>ffmpeg</code> binaries running at hardware-accelerated speeds.
+            </p>
+          </div>
+
+          <!-- Feature 3: Smart Playlist Queue (Dark Slate / Purple) -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper icon-slate">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24">
+                <line x1="8" y1="6" x2="21" y2="6"/>
+                <line x1="8" y1="12" x2="21" y2="12"/>
+                <line x1="8" y1="18" x2="21" y2="18"/>
+                <line x1="3" y1="6" x2="3.01" y2="6"/>
+                <line x1="3" y1="12" x2="3.01" y2="12"/>
+                <line x1="3" y1="18" x2="3.01" y2="18"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Smart Playlist Queue</h3>
+            <p class="feature-desc">
+              Download entire YouTube or video series playlists sequentially into auto-named or custom subfolders with selective video checkmarks.
+            </p>
+          </div>
+
+          <!-- Feature 4: 320kbps MP3 Audio (Warm Amber) -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper icon-amber">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24">
+                <path d="M9 18V5l12-2v13"/>
+                <circle cx="6" cy="18" r="3"/>
+                <circle cx="18" cy="16" r="3"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">320kbps MP3 Audio</h3>
+            <p class="feature-desc">
+              Extract clean, high-bitrate 320kbps MP3 tracks complete with embedded high-resolution album cover art and accurate artist metadata tags.
+            </p>
+          </div>
+
+          <!-- Feature 5: Subtitles & Clean Scripts (Sky Blue) -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper icon-blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Subtitles & Clean Scripts</h3>
+            <p class="feature-desc">
+              Save timed video subtitles (<code>.srt</code>) or clean, timestamp-free text scripts (<code>.txt</code>) for studying, AI summarization, or transcription.
+            </p>
+          </div>
+
+          <!-- Feature 6: HD Thumbnail Saver (Violet / Lilac) -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper icon-purple">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                <circle cx="8.5" cy="8.5" r="1.5"/>
+                <polyline points="21 15 16 10 5 21"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">HD Thumbnail Saver</h3>
+            <p class="feature-desc">
+              Instantly grab and save original maximum-resolution YouTube and social video cover artwork in uncompressed JPG format with one click.
+            </p>
+          </div>
+
+          <!-- Feature 7: Custom File Naming (Gold / Amber) -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper icon-gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24">
+                <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+                <line x1="7" y1="7" x2="7.01" y2="7"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Bulk File Naming Rules</h3>
+            <p class="feature-desc">
+              Rename single files inline or customize playlist prefix tags, sequential numbering (<code>01_</code>, <code>02_</code>), and custom suffix rules across queues.
+            </p>
+          </div>
+
+          <!-- Feature 8: Lossless FLAC & WAV (Mint Green) -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper icon-mint">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24">
+                <path d="M2 10v4"/>
+                <path d="M6 7v10"/>
+                <path d="M10 4v16"/>
+                <path d="M14 7v10"/>
+                <path d="M18 10v4"/>
+                <path d="M22 12v0"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Lossless FLAC & WAV</h3>
+            <p class="feature-desc">
+              Extract studio-grade uncompressed WAV and lossless FLAC audio files for audiophile listening, music production, and professional archiving.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         Showcase Section 1: Smart Playlist Queue (Full Width: #F2ECE3)
+         Asymmetric 2-Column Split: 66% Screenshot Left / 34% Text Right
+         ======================================================================= -->
+    <section class="section showcase-section-1" id="showcase">
+      <div class="container-fluid">
+        <div class="section-header">
+          <h2 class="section-title">Explore Every Screen of ToriX</h2>
+          <p class="section-desc">
+            Take a deep dive into the warm Material UI architecture designed for maximum clarity, speed, and ease of use.
+          </p>
+        </div>
+
+        <div class="showcase-split-grid">
+          <!-- Screenshot Column (66% Width) -->
+          <div class="showcase-image-col">
+            <div class="screenshot-frame">
+              <img src="torix-images/Torix_PlayListDownload_page.png" alt="ToriX Playlist Downloader Screen" width="1300" height="920" loading="lazy">
+            </div>
+          </div>
+
+          <!-- Text Column (34% Width) -->
+          <div class="showcase-details-col">
+            <h3 class="showcase-title">Smart Playlist Queue</h3>
+            <p class="showcase-desc">
+              Never manually sort multi-video series again. ToriX detects complete YouTube or web playlists, organizes items into clean subfolders, and lets you deselect unwanted videos in seconds.
+            </p>
+            <ul class="showcase-checklist">
+              <li>
+                <span class="check-icon">✓</span>
+                <span><strong>Automatic Subfolders:</strong> Automatically creates titled directories matching the series name.</span>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span><strong>Batch Quality Presets:</strong> Apply 8K, 4K, 1080p, or Audio-only settings across all playlist items in one click.</span>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span><strong>Selective Download:</strong> Toggle individual video checkboxes with real-time selection counts and batch clear tools.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         Showcase Section 2: Lossless Audio Mode (Full Width: #FAF8F5)
+         Asymmetric 2-Column Split: 34% Text Left / 66% Screenshot Right
+         ======================================================================= -->
+    <section class="section showcase-section-2" id="showcase-audio">
+      <div class="container-fluid">
+        <div class="showcase-split-grid reverse">
+          <!-- Screenshot Column (66% Width) -->
+          <div class="showcase-image-col">
+            <div class="screenshot-frame">
+              <img src="torix-images/ToriX_AudioDownload_page.png" alt="ToriX Lossless Audio Screen" width="1300" height="920" loading="lazy">
+            </div>
+          </div>
+
+          <!-- Text Column (34% Width) -->
+          <div class="showcase-details-col">
+            <h3 class="showcase-title">Lossless Audio Extraction</h3>
+            <p class="showcase-desc">
+              ToriX switches into a specialized studio emerald mode when audio extraction is selected. Convert music tracks directly into bit-perfect FLAC, uncompressed WAV, or crystal-clear 320kbps MP3.
+            </p>
+            <ul class="showcase-checklist">
+              <li>
+                <span class="check-icon emerald">✓</span>
+                <span><strong>Studio Bitrates:</strong> Choose from 320kbps, 256kbps, 192kbps, or raw original audio streams.</span>
+              </li>
+              <li>
+                <span class="check-icon emerald">✓</span>
+                <span><strong>Audiophile FLAC & WAV:</strong> Bit-perfect uncompressed preservation for critical listening and editing.</span>
+              </li>
+              <li>
+                <span class="check-icon emerald">✓</span>
+                <span><strong>Embedded Cover Artwork:</strong> High-resolution album art automatically injected into exported files.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         Showcase Section 3: Distraction-Free Start (Full Width: #F2ECE3)
+         Asymmetric 2-Column Split: 66% Screenshot Left / 34% Text Right
+         ======================================================================= -->
+    <section class="section showcase-section-3" id="showcase-start">
+      <div class="container-fluid">
+        <div class="showcase-split-grid">
+          <!-- Screenshot Column (66% Width) -->
+          <div class="showcase-image-col">
+            <div class="screenshot-frame">
+              <img src="torix-images/ToriX_Downloader_Page.png" alt="ToriX Minimal Downloader View" width="1300" height="920" loading="lazy">
+            </div>
+          </div>
+
+          <!-- Text Column (34% Width) -->
+          <div class="showcase-details-col">
+            <h3 class="showcase-title">Distraction-Free Archiving</h3>
+            <p class="showcase-desc">
+              When you first open the app, you are greeted with a clean, centered interface. No sidebar ads, no promotional banners, and no clutter.
+            </p>
+            <ul class="showcase-checklist">
+              <li>
+                <span class="check-icon">✓</span>
+                <span><strong>Instant Link Resolution:</strong> Paste any link from YouTube, Instagram, X, TikTok, Facebook, etc.</span>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span><strong>Clipboard Detection:</strong> Streamlined one-click action directly into single video or playlist queue.</span>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span><strong>100% Private:</strong> Media links are processed directly on your computer with zero telemetry.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         System Specifications & File Integrity (Full Width: #F2ECE3)
+         ======================================================================= -->
+    <section class="section specs-section" id="specs">
+      <div class="container-fluid">
+        <div class="section-header">
+          <h2 class="section-title">System Requirements & Verification</h2>
+          <p class="section-desc">
+            ToriX is engineered as a lightweight, self-contained desktop binary. Verify file checksums for 100% cryptographic integrity.
+          </p>
+        </div>
+
+        <div class="specs-grid">
+          <!-- Card 1: Requirements -->
+          <div class="specs-card">
+            <div class="specs-card-header">
+              <div class="specs-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                  <line x1="8" y1="21" x2="16" y2="21"/>
+                  <line x1="12" y1="17" x2="12" y2="21"/>
+                </svg>
+              </div>
+              <h3 class="specs-card-title">System Requirements</h3>
+            </div>
+            <div class="specs-list">
+              <div class="specs-row">
+                <span class="specs-label">Operating System</span>
+                <span class="specs-val">Windows 10 / Windows 11 (64-bit)</span>
+              </div>
+              <div class="specs-row">
+                <span class="specs-label">Processor</span>
+                <span class="specs-val">64-bit Intel or AMD processor</span>
+              </div>
+              <div class="specs-row">
+                <span class="specs-label">Storage Space</span>
+                <span class="specs-val">~400 MB (bundled yt-dlp & FFmpeg included)</span>
+              </div>
+              <div class="specs-row">
+                <span class="specs-label">Internet</span>
+                <span class="specs-val">Active connection for streaming media</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Integrity & Checksum -->
+          <div class="specs-card">
+            <div class="specs-card-header">
+              <div class="specs-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <polyline points="9 12 11 14 15 10"/>
+                </svg>
+              </div>
+              <h3 class="specs-card-title">Cryptographic Integrity</h3>
+            </div>
+            
+            <p style="font-size: 0.9375rem; color: var(--text-secondary); margin-bottom: 12px;">
+              Verify that your downloaded official installer is authentic and unmodified using the official SHA-256 cryptographic hash:
+            </p>
+
+            <div class="checksum-box">
+              <div class="checksum-header">
+                <span class="checksum-title">ToriX-Setup-1.0.0.exe (139.37 MB)</span>
+                <button class="copy-hash-btn" id="copy-hash-btn" aria-label="Copy SHA-256 hash to clipboard">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="13" height="13">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                  </svg>
+                  <span>Copy Hash</span>
+                </button>
+              </div>
+              <code class="checksum-code" id="sha256-hash-val">02d0a9d61775bcb2e3c3415c714f2ca44558e8d6710297365507eb86569db317</code>
+            </div>
+
+            <p style="font-size: 0.8125rem; color: var(--text-tertiary);">
+              Verify in PowerShell: <code>Get-FileHash ToriX-Setup-1.0.0.exe -Algorithm SHA256</code>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         License, Terms & Copyright Section (Full Width: #FAF8F5)
+         ======================================================================= -->
+    <section class="section license-section" id="license">
+      <div class="container-fluid">
+        <div class="section-header">
+          <h2 class="section-title">License & Copyright Terms</h2>
+          <p class="section-desc">
+            ToriX is distributed as Proprietary Closed-Source Freeware. Free for personal, educational, and commercial end-user media archiving.
+          </p>
+        </div>
+
+        <div class="license-card">
+          <div class="license-top">
+            <h3 style="font-size: 1.375rem; font-weight: 800; color: var(--text-primary); margin-bottom: 4px;">
+              ToriX — Forever Freeware & Brand Usage Agreement
+            </h3>
+            <p style="font-size: 0.875rem; color: var(--text-secondary);">
+              Copyright © 2026 Shaikh Mohammad Nafiz. All rights reserved.
+            </p>
+          </div>
+
+          <!-- 6 Key Clauses Grid -->
+          <div class="license-clauses-grid">
+            <div class="license-clause-item">
+              <div class="clause-num">1</div>
+              <h4 class="clause-title">Forever Free & Ad-Free</h4>
+              <p class="clause-text">
+                Built as a completely ad-free utility to make personal archiving accessible to everyone. Anyone may download, install, and use it at zero cost.
+              </p>
+            </div>
+
+            <div class="license-clause-item">
+              <div class="clause-num">2</div>
+              <h4 class="clause-title">Strictly Non-Commercial</h4>
+              <p class="clause-text">
+                Because ToriX is created as a free community utility, no one is permitted to sell, rent, charge fees for, or monetize the software in any form.
+              </p>
+            </div>
+
+            <div class="license-clause-item">
+              <div class="clause-num">3</div>
+              <h4 class="clause-title">Free Redistribution</h4>
+              <p class="clause-text">
+                You are welcome to mirror or share the official unmodified installer anywhere without wrappers, paywalls, or fees, retaining full author credit.
+              </p>
+            </div>
+
+            <div class="license-clause-item">
+              <div class="clause-num">4</div>
+              <h4 class="clause-title">Brand & UI Protection</h4>
+              <p class="clause-text">
+                The ToriX name, logo, custom artwork, and UI/UX design are created by Shaikh Mohammad Nafiz. Do not copy, clone, or rebrand them as your own product.
+              </p>
+            </div>
+
+            <div class="license-clause-item">
+              <div class="clause-num">5</div>
+              <h4 class="clause-title">Open-Source Engines</h4>
+              <p class="clause-text">
+                Powered by open-source command-line utilities yt-dlp (The Unlicense) and FFmpeg (LGPL/GPL). Full engine credits belong to their respective teams.
+              </p>
+            </div>
+
+            <div class="license-clause-item">
+              <div class="clause-num">6</div>
+              <h4 class="clause-title">Software Disclaimer</h4>
+              <p class="clause-text">
+                Provided "as is" without warranty of any kind. The author is not responsible for misuse or third-party platform policy modifications.
+              </p>
+            </div>
+          </div>
+
+          <div class="license-modal-cta">
+            <button class="btn-open-license open-license-modal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+              </svg>
+              <span>Read Full LICENSE.txt Document</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         Bottom Download CTA Section (Full Width: #F4EFE8)
+         ======================================================================= -->
+    <section class="section download-cta-section" id="download">
+      <div class="container-fluid">
+        <div class="bottom-cta-card">
+          <img src="torix-branding/Torix_Desktop_icon.svg" alt="ToriX App Icon" class="cta-app-icon" width="72" height="72">
+          
+          <h2 class="bottom-cta-title">Start Archiving Your Media Today</h2>
+          <p class="bottom-cta-desc">
+            Get the official, clean, and forever-free media downloader for Windows 10 & 11. Zero setup, zero advertisements, and maximum quality.
+          </p>
+
+          <div class="hero-cta-buttons" style="justify-content: center;">
+            <!-- Primary Download Button (Triggers Fair Use Confirmation Modal) -->
+            <a href="https://github.com/shaikhnafiz/torix/releases/download/v1.0.0/ToriX-Setup-1.0.0.exe" class="btn-primary-windows" id="bottom-download-btn" data-download-trigger="windows">
+              <svg class="btn-icon-win" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-13.051-1.802"/>
+              </svg>
+              <span id="bottom-download-label">Download ToriX-Setup-1.0.0.exe</span>
+              <span class="btn-version-pill" id="bottom-size-pill">139.37 MB</span>
+            </a>
+
+            <a href="https://github.com/shaikhnafiz/torix/releases" target="_blank" rel="noopener noreferrer" class="btn-macos-coming-soon" style="cursor: pointer;">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>GitHub Releases Page</span>
+            </a>
+          </div>
+
+          <!-- Static Fair Use Notice Callout Block -->
+          <div class="fair-use-callout">
+            <svg class="fair-use-callout-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <line x1="12" y1="8" x2="12" y2="12"/>
+              <line x1="12" y1="16" x2="12.01" y2="16"/>
+            </svg>
+            <div>
+              <div class="fair-use-callout-title">A note on fair use</div>
+              <p class="fair-use-callout-text">
+                ToriX is a personal-archiving tool. Downloading content may violate a platform's terms of service — only download what you have the right to keep, and be excellent to creators.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       Footer & Developer Attribution (Full Width: #E7E1D8)
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <!-- Brand Summary -->
+      <div class="footer-brand-col">
+        <a href="#top" class="brand-link">
+          <img src="torix-branding/Torix_logo.svg" alt="ToriX Logo" class="brand-icon" width="34" height="38">
+          <img src="torix-branding/Wordmark_Torix.svg" alt="ToriX" class="brand-wordmark" width="95" height="28">
+        </a>
+        <p>
+          Universal desktop media archiver built with high-speed multi-threaded engine. 100% Ad-Free, Forever Free, and crafted for effortless personal archiving.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <div class="footer-col-title">Navigation</div>
+        <ul class="footer-links-list">
+          <li><a href="#features">Key Features</a></li>
+          <li><a href="#showcase">UI Showcase</a></li>
+          <li><a href="#specs">System Specs & SHA-256</a></li>
+          <li><a href="#license">Freeware License Terms</a></li>
+          <li><a href="#download">Official Download</a></li>
+        </ul>
+      </div>
+
+      <!-- Developer Attribution & Subtle Uniform Socials -->
+      <div class="footer-col">
+        <div class="footer-col-title">Developer & Community</div>
+        
+        <div class="developer-attribution-box">
+          <span class="dev-tagline">Crafted with passion by</span>
+          <span class="dev-name">Shaikh Mohammad Nafiz</span>
+        </div>
+
+        <!-- Social Links Cluster (Uniform subtle light-gray bordered buttons) -->
+        <div class="social-links-cluster">
+          <!-- GitHub Link -->
+          <a href="https://github.com/shaikhnafiz" target="_blank" rel="noopener noreferrer" class="social-btn" title="Shaikh Mohammad Nafiz on GitHub" aria-label="Shaikh Mohammad Nafiz on GitHub">
+            <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+
+          <!-- Facebook Link -->
+          <a href="https://www.facebook.com/shaikhmohammad.nafiz" target="_blank" rel="noopener noreferrer" class="social-btn" title="Shaikh Mohammad Nafiz on Facebook" aria-label="Shaikh Mohammad Nafiz on Facebook">
+            <svg viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Legal Notice & Copyright -->
+    <div class="footer-bottom">
+      <div>
+        <span>© 2026 Shaikh Mohammad Nafiz. All rights reserved.</span>
+        <span style="margin: 0 8px;">•</span>
+        <a href="#license" class="open-license-modal">License Agreement</a>
+      </div>
+      <div>
+        <span>Powered by open-source engines <code>yt-dlp</code> & <code>ffmpeg</code></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       Interactive Pre-Download Fair Use Confirmation Modal
+       ========================================================================= -->
+  <div class="download-modal-backdrop" id="download-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="download-modal-title">
+    <div class="download-modal-dialog">
+      <div class="download-modal-header">
+        <div class="download-modal-header-left">
+          <div class="download-modal-icon-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <line x1="12" y1="8" x2="12" y2="12"/>
+              <line x1="12" y1="16" x2="12.01" y2="16"/>
+            </svg>
+          </div>
+          <h3 class="download-modal-title" id="download-modal-title">A note on fair use</h3>
+        </div>
+        <button class="download-modal-close" id="close-download-modal-btn" aria-label="Close dialog">✕</button>
+      </div>
+
+      <div class="download-modal-body">
+        <div class="download-modal-callout">
+          ToriX is a personal-archiving tool. Downloading content may violate a platform's terms of service — only download what you have the right to keep, and be excellent to creators.
+        </div>
+
+        <label class="fair-use-ack-label">
+          <input type="checkbox" id="fair-use-checkbox" class="fair-use-ack-checkbox">
+          <span>I understand and agree to use ToriX responsibly.</span>
+        </label>
+
+        <div class="download-modal-actions">
+          <button class="btn-modal-cancel" id="cancel-download-modal-btn">Cancel</button>
+          <button class="btn-modal-confirm-download" id="confirm-download-btn" disabled>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            <span>Start Download</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       Full Legal License Modal Dialog
+       ========================================================================= -->
+  <div class="legal-modal-backdrop" id="legal-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-license-heading">
+    <div class="legal-modal-dialog">
+      <div class="legal-modal-header">
+        <h3 class="legal-modal-title" id="modal-license-heading">ToriX — Freeware & Brand Usage License</h3>
+        <button class="legal-modal-close close-legal-modal" aria-label="Close license dialog">✕</button>
+      </div>
+
+      <div class="legal-modal-body">
+        <p><strong>Copyright (c) 2026 Shaikh Mohammad Nafiz</strong></p>
+        
+        <h4>1. 100% Ad-Free & Forever Free (Personal Archiving Purpose)</h4>
+        <p>
+          ToriX is built as a completely ad-free and forever-free utility to make personal media archiving simple and accessible for everyone. Anyone may download, install, and use the official software at zero cost.
+        </p>
+
+        <h4>2. Strictly Non-Commercial / No Selling</h4>
+        <p>
+          Because ToriX is created as a free community utility, no one is permitted to sell, rent, charge fees for, or monetize the ToriX installer or software in any form.
+        </p>
+
+        <h4>3. Free Redistribution Under Original Name & Brand</h4>
+        <p>
+          You are welcome to freely share, mirror, or redistribute the unmodified official ToriX installer anywhere (websites, forums, software directories, or among friends), provided that:
+        </p>
+        <ul style="margin: 8px 0 8px 20px;">
+          <li>It is distributed completely free of charge without ads, wrappers, or paywalls.</li>
+          <li>It retains the exact original "ToriX" name, branding, and credit to Shaikh Mohammad Nafiz (https://github.com/shaikhnafiz/torix).</li>
+        </ul>
+
+        <h4>4. Brand & UI Protection</h4>
+        <p>
+          The ToriX name, logo, custom artwork, and user interface (UI/UX) design are created by Shaikh Mohammad Nafiz. Please do not copy, clone, or rebrand the ToriX name, logo, or visual design as your own product.
+        </p>
+
+        <h4>5. Open-Source Engine Credits</h4>
+        <p>
+          ToriX is a desktop user interface wrapper powered by open-source command-line utilities for media fetching and processing:
+        </p>
+        <ul style="margin: 8px 0 8px 20px;">
+          <li><strong>yt-dlp</strong> (The Unlicense / Public Domain) — https://github.com/yt-dlp/yt-dlp</li>
+          <li><strong>FFmpeg</strong> (LGPL / GPL) — https://ffmpeg.org</li>
+        </ul>
+        <p>
+          All core media extraction and conversion credits belong to the respective maintainers of yt-dlp and FFmpeg.
+        </p>
+
+        <h4>6. Disclaimer</h4>
+        <p>
+          This software is provided "as is", without warranty of any kind. The author is not responsible for any misuse or third-party platform policy changes.
+        </p>
+
+        <p style="margin-top: 16px;">
+          <strong>Developer:</strong> Shaikh Mohammad Nafiz<br>
+          <strong>GitHub:</strong> <a href="https://github.com/shaikhnafiz" target="_blank" rel="noopener noreferrer" style="color: var(--accent-primary); text-decoration: underline;">https://github.com/shaikhnafiz</a><br>
+          <strong>Official Releases:</strong> <a href="https://github.com/shaikhnafiz/torix/releases" target="_blank" rel="noopener noreferrer" style="color: var(--accent-primary); text-decoration: underline;">https://github.com/shaikhnafiz/torix/releases</a>
+        </p>
+      </div>
+
+      <div class="legal-modal-footer">
+        <button class="btn-open-license close-legal-modal" style="background-color: var(--accent-primary); color: #FFFFFF; border-color: var(--accent-primary);">
+          Understood & Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
