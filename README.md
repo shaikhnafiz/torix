@@ -152,10 +152,7 @@ ToriX is distributed as **Proprietary Closed-Source Freeware**. Free for persona
   - It is distributed completely free of charge without ads, wrappers, or paywalls.
   - It retains the exact original "ToriX" name, branding, and credit to [Shaikh Mohammad Nafiz](https://github.com/shaikhnafiz/torix).
 - **Brand & UI Protection:** The ToriX name, logo, custom artwork, and user interface (UI/UX) design are created by Shaikh Mohammad Nafiz. Please do not copy, clone, or rebrand the ToriX name, logo, or visual design as your own product.
-- **Open-Source Engine Credits:**
-  - **yt-dlp** (The Unlicense / Public Domain) — [https://github.com/yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
-  - **FFmpeg** (LGPL / GPL) — [https://ffmpeg.org](https://ffmpeg.org)
-  All core extraction and conversion engine credits belong to their respective project maintainers.
+
 
 ---
 
