@@ -1177,6 +1177,30 @@ button {
   margin: 0 auto 36px auto;
 }
 
+/* Bottom Download Button Single-Line Truncation */
+#bottom-download-btn {
+  max-width: 100%;
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+#bottom-download-btn .btn-icon-win {
+  flex-shrink: 0;
+}
+
+#bottom-download-btn #bottom-download-label {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+#bottom-download-btn .btn-version-pill {
+  flex-shrink: 0;
+}
+
 /* --------------------------------------------------------------------------
    Interactive Pre-Download Fair Use Confirmation Modal
    -------------------------------------------------------------------------- */
@@ -1469,8 +1493,9 @@ button {
 
 .footer-bottom {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
+  text-align: center;
   padding-top: 32px;
   border-top: 1px solid var(--border-medium);
   font-size: 0.8125rem;
@@ -1846,34 +1871,41 @@ button {
     width: 100%;
   }
 
-  .hero-cta-buttons {
+  .hero-cta-area .hero-cta-buttons {
     flex-direction: column;
     width: 100%;
-    max-width: 380px;
+    max-width: 310px;
     margin: 0 auto;
-    gap: 12px;
+    gap: 10px;
   }
 
-  .btn-primary-windows,
-  .btn-macos-coming-soon {
-    width: 100%;
+  .hero-cta-area .btn-primary-windows,
+  .hero-cta-area .btn-macos-coming-soon {
+    width: auto;
+    max-width: 310px;
+    margin: 0 auto;
+    padding: 11px 20px;
+    font-size: 0.92rem;
+    min-height: 44px;
     justify-content: center;
-    min-height: 50px;
-    font-size: 0.96875rem;
-    padding: 13px 20px;
     box-sizing: border-box;
   }
 
-  .btn-primary-windows .btn-icon-win {
-    width: 18px;
-    height: 18px;
+  .hero-cta-area .btn-primary-windows .btn-icon-win {
+    width: 17px;
+    height: 17px;
     flex-shrink: 0;
   }
 
-  .btn-macos-coming-soon .apple-icon {
-    width: 16px;
-    height: 16px;
+  .hero-cta-area .btn-macos-coming-soon .apple-icon {
+    width: 15px;
+    height: 15px;
     flex-shrink: 0;
+  }
+
+  .hero-cta-area .btn-primary-windows .btn-version-pill {
+    font-size: 0.72rem;
+    padding: 2px 7px;
   }
 
   /* Two-line centered metadata strip */
@@ -1990,10 +2022,30 @@ button {
   .bottom-cta-card .btn-primary-windows,
   .bottom-cta-card .btn-macos-coming-soon {
     width: 100%;
+    max-width: 100%;
     justify-content: center;
-    min-height: 50px;
+    min-height: 48px;
     font-size: 0.9375rem;
-    padding: 13px 18px;
+    padding: 12px 18px;
+    box-sizing: border-box;
+    white-space: nowrap;
+  }
+
+  .bottom-cta-card #bottom-download-btn {
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .bottom-cta-card #bottom-download-label {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-width: 0;
+  }
+
+  .bottom-cta-card #bottom-download-btn .btn-icon-win,
+  .bottom-cta-card #bottom-download-btn .btn-version-pill {
+    flex-shrink: 0;
   }
 
   .fair-use-callout {
@@ -2368,14 +2420,21 @@ button {
     font-size: 0.75rem;
   }
 
-  .btn-primary-windows {
-    font-size: 0.875rem;
-    padding: 12px 14px;
+  .hero-cta-area .btn-primary-windows,
+  .hero-cta-area .btn-macos-coming-soon {
+    width: auto;
+    max-width: 290px;
+    margin: 0 auto;
+    padding: 10px 16px;
+    font-size: 0.88rem;
+    min-height: 44px;
   }
 
-  .btn-macos-coming-soon {
-    font-size: 0.8125rem;
-    padding: 12px 14px;
+  .bottom-cta-card .btn-primary-windows,
+  .bottom-cta-card .btn-macos-coming-soon {
+    font-size: 0.85rem;
+    padding: 11px 14px;
+    min-height: 44px;
   }
 
   .section {
