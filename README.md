@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Universal Desktop Media Archiver for Windows</b><br />
-  <i>100% Ad-Free • Forever Free Utility • Bit-Perfect 8K Video & Lossless Audio Extraction</i>
+  <i>100% Ad-Free • Forever Free Utility • Bit-Perfect 8K Video & High-Quality Audio Extraction</i>
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@
 
 **ToriX** is a modern, standalone desktop media archiver built for Windows. Engineered with a multi-threaded extraction engine, it provides a clean, distraction-free graphical user interface on top of industry-standard tools without requiring command-line prompts, python environments, or terminal configuration.
 
-Download ultra-high definition videos, bit-perfect lossless audio, whole playlists, high-resolution thumbnails, and subtitle scripts from **1,800+ supported sites** in seconds.
+Download ultra-high definition videos, high-quality audio, whole playlists, high-resolution thumbnails, and subtitle scripts from **1,800+ supported sites** in seconds.
 
 ToriX is distributed as a completely **100% Ad-Free** and **Forever-Free** utility to make personal archiving accessible to everyone. Anyone may download, install, and use the official software at zero cost.
 
@@ -66,11 +66,11 @@ Automated multi-video series detection that groups items into cleanly organized 
 
 ---
 
-### 3. Lossless Audio Extraction Suite (Audiophile FLAC & WAV)
-Dedicated audio workflow extracting bit-perfect uncompressed WAV, audiophile-grade FLAC, and high-bitrate 320kbps MP3 files with embedded high-resolution album cover artwork.
+### 3. High-Quality Audio Extraction Suite
+Dedicated audio workflow exporting audio directly to high-bitrate 320kbps MP3, 256kbps, 192kbps, or Original Source (M4A/Opus) with embedded high-resolution album cover artwork.
 
 <p align="center">
-  <img src="torix-images/ToriX_AudioDownload_page.png" alt="ToriX Lossless Audio Extraction Screen" width="95%" />
+  <img src="torix-images/ToriX_AudioDownload_page.png" alt="ToriX Audio Extraction Screen" width="95%" />
 </p>
 
 ---
@@ -96,7 +96,7 @@ Clean, centered universal URL input view. No third-party advertisements, no prom
 ## ✨ Key Features
 
 - **🎬 Ultra-High Quality Video Downloads:** Download in crisp **8K (4320p)**, **4K (2160p)**, **2K (1440p)**, **1080p Full HD**, 720p HD, and data-saver formats with intelligent resolution fallback.
-- **🎵 Studio-Grade Lossless Audio:** Convert audio streams directly into bit-perfect **FLAC Lossless**, studio **WAV Lossless**, or crystal-clear **320kbps MP3** with embedded album artwork.
+- **🎵 High-Quality Audio Extraction:** Export audio directly to high-bitrate **320kbps MP3**, 256kbps, 192kbps, or **Original Source (M4A/Opus)** with embedded cover artwork.
 - **📑 Smart Playlist Queue:** Download entire video or audio playlists sequentially into automatically titled subfolders with custom numbering rules.
 - **🏷️ Bulk File Naming Controls:** Customize Prefix, Auto-Numbering (`01_`, `02_`), and Suffix tags across all downloaded files in a single click.
 - **📝 Subtitles & Clean Scripts:** Export standard `.srt` subtitle files or timestamp-free `.txt` transcript scripts for study, transcription, and translation.
@@ -132,7 +132,7 @@ Verify that your downloaded official installer is authentic and unmodified using
 
 | File Name | File Size | SHA-256 Cryptographic Checksum |
 |:--- |:--- |:--- |
-| **`ToriX-Setup-1.0.0.exe`** | **139.37 MB** (`146,137,899` bytes) | `02d0a9d61775bcb2e3c3415c714f2ca44558e8d6710297365507eb86569db317` |
+| **`ToriX-Setup-1.0.0.exe`** | **139.37 MB** (`146,140,966` bytes) | `87d71773d0f72aac11ad06270d9bb728197f2a8eb37a7b4e16e72ae7b8da9c6c` |
 
 ### Verify in Windows PowerShell:
 ```powershell
