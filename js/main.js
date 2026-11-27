@@ -318,14 +318,32 @@ document.addEventListener('DOMContentLoaded', () => {
     // Mobile nav drawer toggle
     if (mobileToggle && header) {
       mobileToggle.addEventListener('click', () => {
-        header.classList.toggle('mobile-open');
+        const isOpen = header.classList.toggle('mobile-open');
+        mobileToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
       });
 
       // Close mobile drawer when clicking any link inside
       document.querySelectorAll('.nav-link').forEach(link => {
         link.addEventListener('click', () => {
           header.classList.remove('mobile-open');
+          mobileToggle.setAttribute('aria-expanded', 'false');
         });
+      });
+
+      // Close mobile drawer when clicking outside
+      document.addEventListener('click', (e) => {
+        if (header.classList.contains('mobile-open') && !header.contains(e.target)) {
+          header.classList.remove('mobile-open');
+          mobileToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      // Close mobile drawer on Escape key
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && header.classList.contains('mobile-open')) {
+          header.classList.remove('mobile-open');
+          mobileToggle.setAttribute('aria-expanded', 'false');
+        }
       });
     }
   };
