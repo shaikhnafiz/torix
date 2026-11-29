@@ -354,6 +354,46 @@ document.addEventListener('DOMContentLoaded', () => {
   const initScrollSmoother = () => {
     let smoother = null;
 
+    if ('scrollRestoration' in history) {
+      history.scrollRestoration = 'manual';
+    }
+
+    const getNavHeight = () => {
+      const header = document.getElementById('site-header');
+      return header ? header.offsetHeight : 76;
+    };
+
+    const scrollToTarget = (target, smooth = true) => {
+      if (!target || target === '#' || target === '#top') {
+        if (target === '#top') {
+          if (smoother) {
+            smoother.scrollTo(0, smooth);
+          } else {
+            window.scrollTo({ top: 0, behavior: smooth ? 'smooth' : 'auto' });
+          }
+        }
+        return;
+      }
+
+      const selector = typeof target === 'string' ? target : null;
+      let targetEl = selector ? document.querySelector(selector) : target;
+
+      // Gracefully resolve #specs alias to #specifications if needed
+      if (!targetEl && selector === '#specs') {
+        targetEl = document.querySelector('#specifications');
+      }
+
+      if (targetEl) {
+        const navHeight = getNavHeight();
+        if (smoother) {
+          smoother.scrollTo(targetEl, smooth, `top ${navHeight}px`);
+        } else {
+          const elTop = targetEl.getBoundingClientRect().top + (window.pageYOffset || window.scrollY || 0) - navHeight;
+          window.scrollTo({ top: elTop, behavior: smooth ? 'smooth' : 'auto' });
+        }
+      }
+    };
+
     if (typeof gsap !== 'undefined' && typeof ScrollSmoother !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
       gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
 
@@ -392,31 +432,55 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
 
-    // Smooth scroll for in-page anchor links (e.g., #features, #showcase, #security, #specs, #license, #download)
+    // Smooth scroll for in-page anchor links (e.g., #features, #showcase, #security, #specifications, #license, #download)
     document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
       anchor.addEventListener('click', (e) => {
         const targetId = anchor.getAttribute('href');
         if (targetId && targetId.length > 1 && targetId !== '#') {
           if (targetId === '#top') {
             e.preventDefault();
-            if (smoother) {
-              smoother.scrollTo(0, true);
-            } else {
-              window.scrollTo({ top: 0, behavior: 'smooth' });
-            }
+            scrollToTarget('#top', true);
             return;
           }
-          const targetEl = document.querySelector(targetId);
+          const resolvedSelector = targetId === '#specs' ? '#specifications' : targetId;
+          const targetEl = document.querySelector(resolvedSelector);
           if (targetEl) {
             e.preventDefault();
-            if (smoother) {
-              smoother.scrollTo(targetId, true, 'top top');
-            } else {
-              targetEl.scrollIntoView({ behavior: 'smooth' });
+            scrollToTarget(targetEl, true);
+            if (history.pushState) {
+              history.pushState(null, '', targetId);
             }
           }
         }
       });
+    });
+
+    // Handle initial smooth scroll on page load when a URL hash is present
+    const handleInitialHash = () => {
+      const hash = window.location.hash;
+      if (hash && hash.length > 1 && hash !== '#') {
+        const resolvedSelector = hash === '#specs' ? '#specifications' : hash;
+        const targetEl = document.querySelector(resolvedSelector);
+        if (targetEl) {
+          window.scrollTo(0, 0);
+          setTimeout(() => {
+            if (typeof ScrollTrigger !== 'undefined') {
+              ScrollTrigger.refresh();
+            }
+            scrollToTarget(targetEl, true);
+          }, 100);
+        }
+      }
+    };
+
+    if (window.location.hash) {
+      handleInitialHash();
+    }
+
+    window.addEventListener('hashchange', () => {
+      if (window.location.hash) {
+        scrollToTarget(window.location.hash, true);
+      }
     });
   };
 
