@@ -10,10 +10,10 @@ document.addEventListener('DOMContentLoaded', () => {
   // Global Repository & Download Configuration
   // -------------------------------------------------------------------------
   const REPO_PATH = 'shaikhnafiz/torix';
-  const FALLBACK_DOWNLOAD_URL = 'https://github.com/shaikhnafiz/torix/releases/download/v1.0.0/ToriX-Setup-1.0.0.exe';
-  const FALLBACK_VERSION = 'v1.0.0';
-  const FALLBACK_FILE_SIZE = '139.37 MB';
-  const FALLBACK_FILE_NAME = 'ToriX-Setup-1.0.0.exe';
+  const FALLBACK_DOWNLOAD_URL = 'https://github.com/shaikhnafiz/torix/releases/download/v1.0.1/ToriX-Setup-1.0.1.exe';
+  const FALLBACK_VERSION = 'v1.0.1';
+  const FALLBACK_FILE_SIZE = '139.39 MB';
+  const FALLBACK_FILE_NAME = 'ToriX-Setup-1.0.1.exe';
 
   // Active download target (dynamically updated to newest .exe on release detection)
   let activeDownloadUrl = FALLBACK_DOWNLOAD_URL;
@@ -69,7 +69,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   // -------------------------------------------------------------------------
-  // 2. Dynamic Latest GitHub Release Detection with v1.0.0 Fallback
+  // 2. Dynamic Latest GitHub Release Detection with v1.0.1 Fallback
   // -------------------------------------------------------------------------
   const initLatestRelease = () => {
     const CACHE_KEY = 'torix_latest_release';
@@ -150,8 +150,8 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       })
       .catch(err => {
-        console.info('ToriX: GitHub Release fetch note (using fallback v1.0.0):', err.message);
-        // The hardcoded v1.0.0 direct download URL and 139.37 MB remain active seamlessly
+        console.info('ToriX: GitHub Release fetch note (using fallback v1.0.1):', err.message);
+        // The hardcoded v1.0.1 direct download URL and 139.39 MB remain active seamlessly
       });
   };
 
@@ -348,6 +348,78 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   };
 
+  // -------------------------------------------------------------------------
+  // 7. Site-Wide GSAP Smooth Scrolling (ScrollSmoother) & Anchor Links
+  // -------------------------------------------------------------------------
+  const initScrollSmoother = () => {
+    let smoother = null;
+
+    if (typeof gsap !== 'undefined' && typeof ScrollSmoother !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
+      gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
+
+      const wrapper = document.getElementById('smooth-wrapper');
+      const content = document.getElementById('smooth-content');
+
+      if (wrapper && content) {
+        smoother = ScrollSmoother.create({
+          wrapper: '#smooth-wrapper',
+          content: '#smooth-content',
+          smooth: 2,
+          effects: true
+        });
+
+        // Sticky header shadow sync with ScrollTrigger
+        ScrollTrigger.create({
+          start: 'top -20',
+          onToggle: (self) => {
+            const header = document.getElementById('site-header');
+            if (header) {
+              header.classList.toggle('scrolled', self.isActive);
+            }
+          }
+        });
+
+        // Recalculate ScrollSmoother geometry when images & fonts finish loading
+        window.addEventListener('load', () => {
+          ScrollTrigger.refresh();
+        });
+
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(() => {
+            ScrollTrigger.refresh();
+          });
+        }
+      }
+    }
+
+    // Smooth scroll for in-page anchor links (e.g., #features, #showcase, #security, #specs, #license, #download)
+    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+      anchor.addEventListener('click', (e) => {
+        const targetId = anchor.getAttribute('href');
+        if (targetId && targetId.length > 1 && targetId !== '#') {
+          if (targetId === '#top') {
+            e.preventDefault();
+            if (smoother) {
+              smoother.scrollTo(0, true);
+            } else {
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+            return;
+          }
+          const targetEl = document.querySelector(targetId);
+          if (targetEl) {
+            e.preventDefault();
+            if (smoother) {
+              smoother.scrollTo(targetId, true, 'top top');
+            } else {
+              targetEl.scrollIntoView({ behavior: 'smooth' });
+            }
+          }
+        }
+      });
+    });
+  };
+
   // Initialize interactive components
   initGitHubStars();
   initLatestRelease();
@@ -355,4 +427,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initDownloadModal();
   initLegalModal();
   initNavigation();
+  initScrollSmoother();
 });

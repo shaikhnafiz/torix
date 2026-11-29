@@ -1,0 +1,21 @@
+# Build & Installer Artifacts
+*.exe
+*.msi
+*.zip
+*.tar.gz
+dist/
+build/
+release/
+releases/
+out/
+
+# Node / Dependencies
+node_modules/
+package-lock.json
+
+# IDE / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

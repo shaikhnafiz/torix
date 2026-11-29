@@ -13,16 +13,17 @@
   <a href="https://shaikhnafiz.github.io/torix/">
     <img src="https://img.shields.io/badge/Official%20Website-shaikhnafiz.github.io%2Ftorix-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Website" />
   </a>
-  <a href="https://github.com/shaikhnafiz/torix/releases/download/v1.0.0/ToriX-Setup-1.0.0.exe">
-    <img src="https://img.shields.io/badge/Direct%20Download-Windows%20Setup%20(139MB)-D96B43?style=for-the-badge&logo=windows&logoColor=white" alt="Direct Download" />
+  <a href="https://github.com/shaikhnafiz/torix/releases/download/v1.0.1/ToriX-Setup-1.0.1.exe">
+    <img src="https://img.shields.io/badge/Direct%20Download-Windows%20Setup%20(139.39MB)-D96B43?style=for-the-badge&logo=windows&logoColor=white" alt="Direct Download" />
   </a>
   <a href="https://github.com/shaikhnafiz/torix/releases">
-    <img src="https://img.shields.io/badge/GitHub%20Releases-v1.0.0-1E1B18?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases" />
+    <img src="https://img.shields.io/badge/GitHub%20Releases-v1.0.1-1E1B18?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0078D4?style=flat-square&logo=windows" alt="Platform" />
+  <img src="https://img.shields.io/badge/VirusTotal-0%2F60%20Clean%20(Verified)-059669?style=flat-square&logo=virustotal" alt="VirusTotal Clean" />
   <img src="https://img.shields.io/badge/License-Proprietary%20Freeware-2E6F40?style=flat-square" alt="License" />
   <img src="https://img.shields.io/badge/Engines-yt--dlp%20%2B%20FFmpeg-5856D6?style=flat-square" alt="Engines" />
   <img src="https://img.shields.io/badge/Telemetry-100%25%20Ad--Free%20%26%20Private-059669?style=flat-square" alt="Private" />
@@ -38,11 +39,56 @@
 
 ## ⚡ What is ToriX?
 
-**ToriX** is a modern, standalone desktop media archiver built for Windows. Engineered with a multi-threaded extraction engine, it provides a clean, distraction-free graphical user interface on top of industry-standard tools without requiring command-line prompts, python environments, or terminal configuration.
+**ToriX** is a modern, standalone desktop media archiver built for Windows. Engineered with a high-speed multi-threaded extraction engine, it provides a clean, distraction-free graphical user interface on top of industry-standard tools without requiring command-line prompts, python environments, or terminal configuration.
 
-Download ultra-high definition videos, high-quality audio, whole playlists, high-resolution thumbnails, and subtitle scripts from **1,800+ supported sites** in seconds.
+Download ultra-high definition videos, high-quality audio, whole playlists, high-resolution thumbnails, and clean transcript scripts from **1,800+ supported sites** in seconds.
 
 ToriX is distributed as a completely **100% Ad-Free** and **Forever-Free** utility to make personal archiving accessible to everyone. Anyone may download, install, and use the official software at zero cost.
+
+---
+
+## 🛡️ Security, Malware-Free Guarantee & Build Verification
+
+User trust and software transparency are our highest priorities. Every official ToriX release is independently scanned on [VirusTotal](https://www.virustotal.com/) and accompanied by verifiable SHA-256 cryptographic hashes.
+
+- **100% Virus & Malware-Free:** Scanned across 60 industry-leading antivirus engines with **0 detections**.
+- **No Bundled Software:** Zero third-party installers, adware, tracking scripts, or analytics telemetry.
+- **Independent Verification:** Verify the live scan report directly on VirusTotal anytime:  
+  👉 **[View Live VirusTotal Analysis Report for v1.0.1 ↗](https://www.virustotal.com/gui/file/e24558e1ce1a249b7b15cea986a757a52b67e381422427272c15427f541693b2/detection)**
+
+<p align="center">
+  <a href="https://www.virustotal.com/gui/file/e24558e1ce1a249b7b15cea986a757a52b67e381422427272c15427f541693b2/detection">
+    <img src="torix-images/VirusTotal_Scan_report_ToriX_Universal_Media_downloader.png" alt="Official VirusTotal Scan Report for ToriX Universal Media Downloader v1.0.1" width="95%" />
+  </a>
+</p>
+
+### Official Cryptographic Checksum (v1.0.1)
+
+| File Name | File Size | VirusTotal Result | SHA-256 Cryptographic Checksum |
+|:--- |:--- |:--- |:--- |
+| **`ToriX-Setup-1.0.1.exe`** | **139.39 MB** | **0 / 60 Clean** | `e24558e1ce1a249b7b15cea986a757a52b67e381422427272c15427f541693b2` |
+
+#### Verify in Windows PowerShell:
+```powershell
+Get-FileHash ToriX-Setup-1.0.1.exe -Algorithm SHA256
+```
+
+> [!NOTE]
+> **Windows SmartScreen Notice:** ToriX is an independent, 100% free community project. Because commercial code-signing certificates cost hundreds of dollars annually, Microsoft Defender SmartScreen may display a generic *"Unknown Publisher"* warning. Click **"More info"** and then **"Run anyway"** to proceed. As confirmed by the 0/60 clean VirusTotal scan and matching SHA-256 checksum, the installer is completely safe and unmodified.
+
+---
+
+## ✨ Key Features
+
+- **🎬 Ultra-High Quality Video Downloads:** Download in crisp **8K (4320p)**, **4K (2160p)**, **2K (1440p)**, **1080p Full HD**, 720p HD, and data-saver formats with intelligent resolution fallback.
+- **🎵 High-Quality Audio Extraction:** Export audio directly to high-bitrate **320kbps MP3**, 256kbps, 192kbps, or **Original Source (M4A/Opus)** with embedded cover artwork.
+- **📑 Smart Playlist Queue:** Download entire video or audio playlists sequentially into automatically structured or custom subfolders.
+- **🏷️ Bulk File Naming System:** Customize Prefix, Auto-Numbering (`01_`, `02_`), and Suffix tags across all items in a single click.
+- **📝 Subtitles & Clean Scripts:** Save video subtitles (`.srt`) or clean, timestamp-free text scripts (`.txt`) for study and transcription with intelligent auto-caption fallback and overlapping sentence deduplication.
+- **🖼️ High-Res Thumbnail Grabber:** Save original maximum-resolution YouTube/video cover art in JPG format.
+- **🚀 Built-in Engines:** Bundled with pre-configured `yt-dlp` and `ffmpeg` binaries — zero manual setup, environment variables, or terminal commands required.
+- **🛡️ VirusTotal Verified & Clean:** Every official release binary is scanned across 60+ security engines on VirusTotal with 0 detections and verified via public SHA-256 checksums.
+- **🔒 Private & Ad-Free:** Zero third-party ad networks and no tracking scripts — built to strictly respect your privacy.
 
 ---
 
@@ -93,23 +139,10 @@ Clean, centered universal URL input view. No third-party advertisements, no prom
 
 ---
 
-## ✨ Key Features
-
-- **🎬 Ultra-High Quality Video Downloads:** Download in crisp **8K (4320p)**, **4K (2160p)**, **2K (1440p)**, **1080p Full HD**, 720p HD, and data-saver formats with intelligent resolution fallback.
-- **🎵 High-Quality Audio Extraction:** Export audio directly to high-bitrate **320kbps MP3**, 256kbps, 192kbps, or **Original Source (M4A/Opus)** with embedded cover artwork.
-- **📑 Smart Playlist Queue:** Download entire video or audio playlists sequentially into automatically titled subfolders with custom numbering rules.
-- **🏷️ Bulk File Naming Controls:** Customize Prefix, Auto-Numbering (`01_`, `02_`), and Suffix tags across all downloaded files in a single click.
-- **📝 Subtitles & Clean Scripts:** Export standard `.srt` subtitle files or timestamp-free `.txt` transcript scripts for study, transcription, and translation.
-- **🖼️ High-Res Thumbnail Grabber:** Save original maximum-resolution YouTube and web cover artwork directly in pristine JPG format.
-- **🚀 Pre-Bundled Binaries:** Built-in, optimized `yt-dlp` and `ffmpeg` binaries — zero manual setup, environment variables, or terminal commands needed.
-- **🔒 Private & 100% Ad-Free:** Zero third-party ad networks, no tracking telemetry, and no hidden subscriptions. All media processing happens locally on your computer.
-
----
-
 ## 📥 Download & Installation
 
 1. Visit the [**Official ToriX Landing Page**](https://shaikhnafiz.github.io/torix/) or browse the [**GitHub Releases**](https://github.com/shaikhnafiz/torix/releases) page.
-2. Download the official installer: [**`ToriX-Setup-1.0.0.exe`**](https://github.com/shaikhnafiz/torix/releases/download/v1.0.0/ToriX-Setup-1.0.0.exe) (~139 MB).
+2. Download the official installer: [**`ToriX-Setup-1.0.1.exe`**](https://github.com/shaikhnafiz/torix/releases/download/v1.0.1/ToriX-Setup-1.0.1.exe) (~139.39 MB).
 3. Run the installer wizard and follow the setup steps (select install folder and optional desktop shortcut).
 4. Launch **ToriX**, paste any media link, and archive your content!
 
@@ -120,24 +153,9 @@ Clean, centered universal URL input view. No third-party advertisements, no prom
 | Requirement | Minimum / Recommended Specification |
 |:--- |:--- |
 | **Operating System** | Windows 10 or Windows 11 (64-bit) |
-| **Processor** | 64-bit Intel or AMD processor |
+| **Processor** | 64-bit Intel or AMD processor (x64) |
 | **Storage Space** | ~400 MB free disk space (includes bundled extraction engines) |
 | **Internet Connection** | Active broadband connection for streaming media fetching |
-
----
-
-## 🔒 Cryptographic Integrity & File Checksums
-
-Verify that your downloaded official installer is authentic and unmodified using the official SHA-256 cryptographic hash:
-
-| File Name | File Size | SHA-256 Cryptographic Checksum |
-|:--- |:--- |:--- |
-| **`ToriX-Setup-1.0.0.exe`** | **139.37 MB** (`146,140,966` bytes) | `87d71773d0f72aac11ad06270d9bb728197f2a8eb37a7b4e16e72ae7b8da9c6c` |
-
-### Verify in Windows PowerShell:
-```powershell
-Get-FileHash ToriX-Setup-1.0.0.exe -Algorithm SHA256
-```
 
 ---
 
