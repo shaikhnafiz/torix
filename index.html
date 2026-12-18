@@ -48,9 +48,9 @@
       "price": "0",
       "priceCurrency": "USD"
     },
-    "softwareVersion": "1.0.1",
+    "softwareVersion": "1.0.2",
     "fileSize": "139.39 MB",
-    "downloadUrl": "https://github.com/shaikhnafiz/torix/releases/download/v1.0.1/ToriX-Setup-1.0.1.exe",
+    "downloadUrl": "https://github.com/shaikhnafiz/torix/releases/download/v1.0.2/ToriX-Setup-1.0.2.exe",
     "author": {
       "@type": "Person",
       "name": "Shaikh Mohammad Nafiz",
@@ -120,7 +120,7 @@
         </a>
 
         <!-- Header CTA Button (Triggers Fair Use Confirmation Modal) -->
-        <a href="https://github.com/shaikhnafiz/torix/releases/download/v1.0.1/ToriX-Setup-1.0.1.exe" class="nav-cta-btn" data-download-trigger="windows">
+        <a href="https://github.com/shaikhnafiz/torix/releases/download/v1.0.2/ToriX-Setup-1.0.2.exe" class="nav-cta-btn" data-download-trigger="windows">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
             <polyline points="7 10 12 15 17 10"/>
@@ -139,12 +139,7 @@
     </div>
   </header>
 
-  <!-- =========================================================================
-       GSAP ScrollSmoother Page Wrapper & Content Containers
-       ========================================================================= -->
-  <div id="smooth-wrapper">
-    <div id="smooth-content">
-      <main>
+  <main>
     <!-- =======================================================================
          Hero Section (Full Width: #F4EFE8)
          ======================================================================= -->
@@ -169,13 +164,13 @@
         <div class="hero-cta-area">
           <div class="hero-cta-buttons">
             <!-- Primary Windows Download CTA (Triggers Fair Use Confirmation Modal) -->
-            <a href="https://github.com/shaikhnafiz/torix/releases/download/v1.0.1/ToriX-Setup-1.0.1.exe" class="btn-primary-windows" id="hero-download-btn" data-download-trigger="windows">
+            <a href="https://github.com/shaikhnafiz/torix/releases/download/v1.0.2/ToriX-Setup-1.0.2.exe" class="btn-primary-windows" id="hero-download-btn" data-download-trigger="windows">
               <!-- Windows Metro SVG Icon -->
               <svg class="btn-icon-win" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-13.051-1.802"/>
               </svg>
               <span>Download for Windows</span>
-              <span class="btn-version-pill" id="hero-version-pill">v1.0.1</span>
+              <span class="btn-version-pill" id="hero-version-pill">v1.0.2</span>
             </a>
 
             <!-- macOS Coming Soon Pill -->
@@ -563,7 +558,7 @@
                 </div>
                 <span class="vt-status-clean-badge">Clean &amp; Safe</span>
               </div>
-              <a href="https://www.virustotal.com/gui/file/e24558e1ce1a249b7b15cea986a757a52b67e381422427272c15427f541693b2/detection" target="_blank" rel="noopener noreferrer" class="vt-live-btn" title="Inspect the live scan report on VirusTotal.com">
+              <a href="https://www.virustotal.com/gui/file/45a730a46fbde9fc48a4d9b1d3c1fd4be16900f4446aec84dee6beb0558451a9/detection" target="_blank" rel="noopener noreferrer" class="vt-live-btn" id="vt-live-link" title="Inspect the live scan report on VirusTotal.com">
                 <span>Verify Live on VirusTotal</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15">
                   <line x1="7" y1="17" x2="17" y2="7"/>
@@ -572,9 +567,9 @@
               </a>
             </div>
 
-            <!-- Crisp Framed Screenshot Preview -->
+            <!-- Crisp Framed SVG Scan Report Preview -->
             <div class="vt-image-frame">
-              <img src="torix-images/VirusTotal_Scan_report_ToriX_Universal_Media_downloader.png" alt="VirusTotal Scan Report for ToriX Universal Media Downloader v1.0.1" width="1280" height="960" loading="lazy">
+              <img src="./torix-images/Torixv1.0.2_VirusTotalScanReport%201.svg" alt="VirusTotal Scan Report for ToriX Universal Media Downloader v1.0.2" width="1096" height="882" loading="lazy">
             </div>
           </div>
 
@@ -591,7 +586,7 @@
                 </div>
                 <div>
                   <h3 class="security-card-title">SHA-256 Cryptographic Checksum</h3>
-                  <span class="security-card-subtitle">Bit-perfect verification for release v1.0.1</span>
+                  <span class="security-card-subtitle" id="checksum-release-label">Bit-perfect verification for release v1.0.2</span>
                 </div>
               </div>
 
@@ -601,7 +596,7 @@
 
               <div class="checksum-box">
                 <div class="checksum-header">
-                  <span class="checksum-title">ToriX-Setup-1.0.1.exe (139.39 MB)</span>
+                  <span class="checksum-title" id="checksum-file-label">ToriX-Setup-1.0.2.exe (139.39 MB)</span>
                   <button class="copy-hash-btn" id="copy-hash-btn" aria-label="Copy SHA-256 hash to clipboard">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="13" height="13">
                       <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
@@ -610,12 +605,12 @@
                     <span>Copy Hash</span>
                   </button>
                 </div>
-                <code class="checksum-code" id="sha256-hash-val">e24558e1ce1a249b7b15cea986a757a52b67e381422427272c15427f541693b2</code>
+                <code class="checksum-code" id="sha256-hash-val">45a730a46fbde9fc48a4d9b1d3c1fd4be16900f4446aec84dee6beb0558451a9</code>
               </div>
 
               <div class="powershell-tip">
                 <span class="tip-label">Verify in PowerShell:</span>
-                <code class="powershell-cmd">Get-FileHash ToriX-Setup-1.0.1.exe -Algorithm SHA256</code>
+                <code class="powershell-cmd" id="powershell-verify-cmd">Get-FileHash ToriX-Setup-1.0.2.exe -Algorithm SHA256</code>
               </div>
             </div>
 
@@ -859,11 +854,11 @@
 
           <div class="hero-cta-buttons" style="justify-content: center;">
             <!-- Primary Download Button (Triggers Fair Use Confirmation Modal) -->
-            <a href="https://github.com/shaikhnafiz/torix/releases/download/v1.0.1/ToriX-Setup-1.0.1.exe" class="btn-primary-windows" id="bottom-download-btn" data-download-trigger="windows">
+            <a href="https://github.com/shaikhnafiz/torix/releases/download/v1.0.2/ToriX-Setup-1.0.2.exe" class="btn-primary-windows" id="bottom-download-btn" data-download-trigger="windows">
               <svg class="btn-icon-win" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-13.051-1.802"/>
               </svg>
-              <span id="bottom-download-label">Download ToriX-Setup-1.0.1.exe</span>
+              <span id="bottom-download-label">Download ToriX-Setup-1.0.2.exe</span>
               <span class="btn-version-pill" id="bottom-size-pill">139.39 MB</span>
             </a>
 
@@ -917,7 +912,7 @@
           <li><a href="#features">Key Features</a></li>
           <li><a href="#showcase">UI Showcase</a></li>
           <li><a href="#security">Security & VirusTotal</a></li>
-          <li><a href="#specs">System Requirements</a></li>
+          <li><a href="#specifications">System Requirements</a></li>
           <li><a href="#license">Freeware License Terms</a></li>
           <li><a href="#download">Official Download</a></li>
         </ul>
@@ -956,8 +951,6 @@
       </div>
     </div>
   </footer>
-    </div><!-- /#smooth-content -->
-  </div><!-- /#smooth-wrapper -->
 
   <!-- =========================================================================
        Interactive Pre-Download Fair Use Confirmation Modal
@@ -1071,11 +1064,6 @@
       </div>
     </div>
   </div>
-
-  <!-- GSAP & ScrollSmoother CDN Scripts -->
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollSmoother.min.js"></script>
 
   <!-- Application Scripts -->
   <script src="js/main.js"></script>

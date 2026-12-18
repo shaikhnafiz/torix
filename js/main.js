@@ -10,10 +10,11 @@ document.addEventListener('DOMContentLoaded', () => {
   // Global Repository & Download Configuration
   // -------------------------------------------------------------------------
   const REPO_PATH = 'shaikhnafiz/torix';
-  const FALLBACK_DOWNLOAD_URL = 'https://github.com/shaikhnafiz/torix/releases/download/v1.0.1/ToriX-Setup-1.0.1.exe';
-  const FALLBACK_VERSION = 'v1.0.1';
+  const FALLBACK_DOWNLOAD_URL = 'https://github.com/shaikhnafiz/torix/releases/download/v1.0.2/ToriX-Setup-1.0.2.exe';
+  const FALLBACK_VERSION = 'v1.0.2';
   const FALLBACK_FILE_SIZE = '139.39 MB';
-  const FALLBACK_FILE_NAME = 'ToriX-Setup-1.0.1.exe';
+  const FALLBACK_FILE_NAME = 'ToriX-Setup-1.0.2.exe';
+  const FALLBACK_SHA256 = '45a730a46fbde9fc48a4d9b1d3c1fd4be16900f4446aec84dee6beb0558451a9';
 
   // Active download target (dynamically updated to newest .exe on release detection)
   let activeDownloadUrl = FALLBACK_DOWNLOAD_URL;
@@ -69,17 +70,48 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   // -------------------------------------------------------------------------
-  // 2. Dynamic Latest GitHub Release Detection with v1.0.1 Fallback
+  // 2. Dynamic Latest GitHub Release & SHA-256 Detection with v1.0.2 Fallback
   // -------------------------------------------------------------------------
+  const extractSha256 = (text) => {
+    if (!text || typeof text !== 'string') return null;
+    const match = text.match(/(?:sha256:)?\b([a-fA-F0-9]{64})\b/);
+    return match ? match[1].toLowerCase() : null;
+  };
+
+  const extractSha256FromReadme = (readmeText, assetName) => {
+    if (!readmeText || typeof readmeText !== 'string') return null;
+    if (assetName) {
+      const lines = readmeText.split(/\r?\n/);
+      for (const line of lines) {
+        if (line.includes(assetName)) {
+          const lineHash = extractSha256(line);
+          if (lineHash) return lineHash;
+        }
+      }
+    }
+    const checksumSectionIdx = readmeText.indexOf('Official Cryptographic Checksum');
+    if (checksumSectionIdx !== -1) {
+      const sectionHash = extractSha256(readmeText.slice(checksumSectionIdx));
+      if (sectionHash) return sectionHash;
+    }
+    return extractSha256(readmeText);
+  };
+
   const initLatestRelease = () => {
-    const CACHE_KEY = 'torix_latest_release';
-    const CACHE_TIME_KEY = 'torix_latest_release_time';
+    const CACHE_KEY = 'torix_latest_release_v2';
+    const CACHE_TIME_KEY = 'torix_latest_release_time_v2';
     const ONE_HOUR = 60 * 60 * 1000;
 
     const heroVersionPill = document.getElementById('hero-version-pill');
     const bottomSizePill = document.getElementById('bottom-size-pill');
     const bottomDownloadLabel = document.getElementById('bottom-download-label');
     const downloadTriggers = document.querySelectorAll('[data-download-trigger="windows"]');
+    const checksumReleaseLabel = document.getElementById('checksum-release-label');
+    const checksumFileLabel = document.getElementById('checksum-file-label');
+    const sha256HashVal = document.getElementById('sha256-hash-val');
+    const copyHashBtn = document.getElementById('copy-hash-btn');
+    const powershellVerifyCmd = document.getElementById('powershell-verify-cmd');
+    const vtLiveLink = document.getElementById('vt-live-link');
 
     const updateDOMWithRelease = (info) => {
       if (!info) return;
@@ -101,6 +133,30 @@ document.addEventListener('DOMContentLoaded', () => {
 
       if (info.assetName && bottomDownloadLabel) {
         bottomDownloadLabel.textContent = `Download ${info.assetName}`;
+      }
+
+      if (info.tagName && checksumReleaseLabel) {
+        checksumReleaseLabel.textContent = `Bit-perfect verification for release ${info.tagName}`;
+      }
+
+      if (info.assetName && info.sizeMB && checksumFileLabel) {
+        checksumFileLabel.textContent = `${info.assetName} (${info.sizeMB})`;
+      }
+
+      if (info.sha256) {
+        if (sha256HashVal) {
+          sha256HashVal.textContent = info.sha256;
+        }
+        if (copyHashBtn) {
+          copyHashBtn.dataset.hash = info.sha256;
+        }
+        if (vtLiveLink) {
+          vtLiveLink.setAttribute('href', `https://www.virustotal.com/gui/file/${info.sha256}/detection`);
+        }
+      }
+
+      if (info.assetName && powershellVerifyCmd) {
+        powershellVerifyCmd.textContent = `Get-FileHash ${info.assetName} -Algorithm SHA256`;
       }
     };
 
@@ -124,24 +180,43 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.json();
       })
-      .then(data => {
+      .then(async (data) => {
         if (!data || !Array.isArray(data.assets)) return;
 
         // Find .exe installer asset (case-insensitive)
-        const exeAsset = data.assets.find(asset => 
+        const exeAsset = data.assets.find(asset =>
           typeof asset.name === 'string' && asset.name.toLowerCase().endsWith('.exe')
         );
 
         if (exeAsset && exeAsset.browser_download_url) {
+          const rawTag = data.tag_name || FALLBACK_VERSION;
+          const normalizedTag = rawTag.startsWith('v') ? rawTag : `v${rawTag}`;
+          const assetName = exeAsset.name || FALLBACK_FILE_NAME;
           const sizeMB = typeof exeAsset.size === 'number'
             ? (exeAsset.size / (1024 * 1024)).toFixed(2) + ' MB'
             : FALLBACK_FILE_SIZE;
 
+          // Resolve SHA-256: asset.digest -> release body -> raw README.md -> fallback
+          let sha256 = extractSha256(exeAsset.digest) || extractSha256(data.body);
+
+          if (!sha256) {
+            try {
+              const readmeRes = await fetch(`https://raw.githubusercontent.com/${REPO_PATH}/main/README.md`);
+              if (readmeRes.ok) {
+                const readmeText = await readmeRes.text();
+                sha256 = extractSha256FromReadme(readmeText, assetName);
+              }
+            } catch (readmeErr) {
+              console.info('ToriX: README SHA-256 fetch note:', readmeErr.message);
+            }
+          }
+
           const releaseInfo = {
-            tagName: data.tag_name || FALLBACK_VERSION,
-            assetName: exeAsset.name || FALLBACK_FILE_NAME,
+            tagName: normalizedTag,
+            assetName,
             downloadUrl: exeAsset.browser_download_url,
-            sizeMB: sizeMB
+            sizeMB,
+            sha256: sha256 || FALLBACK_SHA256
           };
 
           updateDOMWithRelease(releaseInfo);
@@ -150,8 +225,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       })
       .catch(err => {
-        console.info('ToriX: GitHub Release fetch note (using fallback v1.0.1):', err.message);
-        // The hardcoded v1.0.1 direct download URL and 139.39 MB remain active seamlessly
+        console.info('ToriX: GitHub Release fetch note (using fallback v1.0.2):', err.message);
       });
   };
 
@@ -165,7 +239,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!copyBtn || !hashEl) return;
 
     copyBtn.addEventListener('click', () => {
-      const hashText = hashEl.textContent.trim();
+      const hashText = (copyBtn.dataset.hash || hashEl.textContent).trim();
       navigator.clipboard.writeText(hashText).then(() => {
         const originalText = copyBtn.innerHTML;
         copyBtn.innerHTML = '✓ Copied!';
@@ -348,142 +422,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   };
 
-  // -------------------------------------------------------------------------
-  // 7. Site-Wide GSAP Smooth Scrolling (ScrollSmoother) & Anchor Links
-  // -------------------------------------------------------------------------
-  const initScrollSmoother = () => {
-    let smoother = null;
-
-    if ('scrollRestoration' in history) {
-      history.scrollRestoration = 'manual';
-    }
-
-    const getNavHeight = () => {
-      const header = document.getElementById('site-header');
-      return header ? header.offsetHeight : 76;
-    };
-
-    const scrollToTarget = (target, smooth = true) => {
-      if (!target || target === '#' || target === '#top') {
-        if (target === '#top') {
-          if (smoother) {
-            smoother.scrollTo(0, smooth);
-          } else {
-            window.scrollTo({ top: 0, behavior: smooth ? 'smooth' : 'auto' });
-          }
-        }
-        return;
-      }
-
-      const selector = typeof target === 'string' ? target : null;
-      let targetEl = selector ? document.querySelector(selector) : target;
-
-      // Gracefully resolve #specs alias to #specifications if needed
-      if (!targetEl && selector === '#specs') {
-        targetEl = document.querySelector('#specifications');
-      }
-
-      if (targetEl) {
-        const navHeight = getNavHeight();
-        if (smoother) {
-          smoother.scrollTo(targetEl, smooth, `top ${navHeight}px`);
-        } else {
-          const elTop = targetEl.getBoundingClientRect().top + (window.pageYOffset || window.scrollY || 0) - navHeight;
-          window.scrollTo({ top: elTop, behavior: smooth ? 'smooth' : 'auto' });
-        }
-      }
-    };
-
-    if (typeof gsap !== 'undefined' && typeof ScrollSmoother !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
-      gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
-
-      const wrapper = document.getElementById('smooth-wrapper');
-      const content = document.getElementById('smooth-content');
-
-      if (wrapper && content) {
-        smoother = ScrollSmoother.create({
-          wrapper: '#smooth-wrapper',
-          content: '#smooth-content',
-          smooth: 2,
-          effects: true
-        });
-
-        // Sticky header shadow sync with ScrollTrigger
-        ScrollTrigger.create({
-          start: 'top -20',
-          onToggle: (self) => {
-            const header = document.getElementById('site-header');
-            if (header) {
-              header.classList.toggle('scrolled', self.isActive);
-            }
-          }
-        });
-
-        // Recalculate ScrollSmoother geometry when images & fonts finish loading
-        window.addEventListener('load', () => {
-          ScrollTrigger.refresh();
-        });
-
-        if (document.fonts && document.fonts.ready) {
-          document.fonts.ready.then(() => {
-            ScrollTrigger.refresh();
-          });
-        }
-      }
-    }
-
-    // Smooth scroll for in-page anchor links (e.g., #features, #showcase, #security, #specifications, #license, #download)
-    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-      anchor.addEventListener('click', (e) => {
-        const targetId = anchor.getAttribute('href');
-        if (targetId && targetId.length > 1 && targetId !== '#') {
-          if (targetId === '#top') {
-            e.preventDefault();
-            scrollToTarget('#top', true);
-            return;
-          }
-          const resolvedSelector = targetId === '#specs' ? '#specifications' : targetId;
-          const targetEl = document.querySelector(resolvedSelector);
-          if (targetEl) {
-            e.preventDefault();
-            scrollToTarget(targetEl, true);
-            if (history.pushState) {
-              history.pushState(null, '', targetId);
-            }
-          }
-        }
-      });
-    });
-
-    // Handle initial smooth scroll on page load when a URL hash is present
-    const handleInitialHash = () => {
-      const hash = window.location.hash;
-      if (hash && hash.length > 1 && hash !== '#') {
-        const resolvedSelector = hash === '#specs' ? '#specifications' : hash;
-        const targetEl = document.querySelector(resolvedSelector);
-        if (targetEl) {
-          window.scrollTo(0, 0);
-          setTimeout(() => {
-            if (typeof ScrollTrigger !== 'undefined') {
-              ScrollTrigger.refresh();
-            }
-            scrollToTarget(targetEl, true);
-          }, 100);
-        }
-      }
-    };
-
-    if (window.location.hash) {
-      handleInitialHash();
-    }
-
-    window.addEventListener('hashchange', () => {
-      if (window.location.hash) {
-        scrollToTarget(window.location.hash, true);
-      }
-    });
-  };
-
   // Initialize interactive components
   initGitHubStars();
   initLatestRelease();
@@ -491,5 +429,4 @@ document.addEventListener('DOMContentLoaded', () => {
   initDownloadModal();
   initLegalModal();
   initNavigation();
-  initScrollSmoother();
 });
