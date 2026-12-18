@@ -13,11 +13,11 @@
   <a href="https://shaikhnafiz.github.io/torix/">
     <img src="https://img.shields.io/badge/Official%20Website-shaikhnafiz.github.io%2Ftorix-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Website" />
   </a>
-  <a href="https://github.com/shaikhnafiz/torix/releases/download/v1.0.1/ToriX-Setup-1.0.1.exe">
-    <img src="https://img.shields.io/badge/Direct%20Download-Windows%20Setup%20(139.39MB)-D96B43?style=for-the-badge&logo=windows&logoColor=white" alt="Direct Download" />
+  <a href="https://github.com/shaikhnafiz/torix/releases/latest">
+    <img src="https://img.shields.io/badge/Download-Latest%20Windows%20Setup%20(139.39MB)-D96B43?style=for-the-badge&logo=windows&logoColor=white" alt="Download Latest Windows Setup" />
   </a>
-  <a href="https://github.com/shaikhnafiz/torix/releases">
-    <img src="https://img.shields.io/badge/GitHub%20Releases-v1.0.1-1E1B18?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases" />
+  <a href="https://github.com/shaikhnafiz/torix/releases/latest">
+    <img src="https://img.shields.io/github/v/release/shaikhnafiz/torix?style=for-the-badge&logo=github&logoColor=white&color=1E1B18&label=Latest%20Release" alt="Latest Release" />
   </a>
 </p>
 
@@ -54,7 +54,7 @@ User trust and software transparency are our highest priorities. Every official 
 - **100% Virus & Malware-Free:** Scanned across 60 industry-leading antivirus engines with **0 detections**.
 - **No Bundled Software:** Zero third-party installers, adware, tracking scripts, or analytics telemetry.
 - **Independent Verification:** Verify the live scan report directly on VirusTotal anytime:  
-  👉 **[View Live VirusTotal Analysis Report for v1.0.1 ↗](https://www.virustotal.com/gui/file/e24558e1ce1a249b7b15cea986a757a52b67e381422427272c15427f541693b2/detection)**
+  👉 **[View Live VirusTotal Analysis Report for v1.0.2 ↗](https://www.virustotal.com/gui/file/45a730a46fbde9fc48a4d9b1d3c1fd4be16900f4446aec84dee6beb0558451a9/detection)**
 
 <p align="center">
   <a href="https://www.virustotal.com/gui/file/e24558e1ce1a249b7b15cea986a757a52b67e381422427272c15427f541693b2/detection">
@@ -62,15 +62,16 @@ User trust and software transparency are our highest priorities. Every official 
   </a>
 </p>
 
-### Official Cryptographic Checksum (v1.0.1)
+### Official Cryptographic Checksum (v1.0.2)
 
-| File Name | File Size | VirusTotal Result | SHA-256 Cryptographic Checksum |
-|:--- |:--- |:--- |:--- |
-| **`ToriX-Setup-1.0.1.exe`** | **139.39 MB** | **0 / 60 Clean** | `e24558e1ce1a249b7b15cea986a757a52b67e381422427272c15427f541693b2` |
+| File Name                   | File Size     | VirusTotal Result | SHA-256 Cryptographic Checksum                                     |
+|:--------------------------- |:------------- |:----------------- |:------------------------------------------------------------------ |
+| **`ToriX-Setup-1.0.2.exe`** | **139.39 MB** | **0 / 60 Clean**  | `45a730a46fbde9fc48a4d9b1d3c1fd4be16900f4446aec84dee6beb0558451a9` |
 
 #### Verify in Windows PowerShell:
+
 ```powershell
-Get-FileHash ToriX-Setup-1.0.1.exe -Algorithm SHA256
+Get-FileHash ToriX-Setup-1.0.2.exe -Algorithm SHA256
 ```
 
 > [!NOTE]
@@ -95,6 +96,7 @@ Get-FileHash ToriX-Setup-1.0.1.exe -Algorithm SHA256
 ## 📸 Screenshots & Interface Preview
 
 ### 1. Single Video Downloader Screen
+
 Universal media fetcher featuring video/audio format toggling, granular resolution selection (from 8K down to 360p), custom file naming, embedded thumbnail extraction, and subtitle script options.
 
 <p align="center">
@@ -104,6 +106,7 @@ Universal media fetcher featuring video/audio format toggling, granular resoluti
 ---
 
 ### 2. Smart Playlist Queue Architecture
+
 Automated multi-video series detection that groups items into cleanly organized subfolders, applies batch resolution presets in one click, and offers selective checkbox toggling with real-time selection counters.
 
 <p align="center">
@@ -113,6 +116,7 @@ Automated multi-video series detection that groups items into cleanly organized 
 ---
 
 ### 3. High-Quality Audio Extraction Suite
+
 Dedicated audio workflow exporting audio directly to high-bitrate 320kbps MP3, 256kbps, 192kbps, or Original Source (M4A/Opus) with embedded high-resolution album cover artwork.
 
 <p align="center">
@@ -122,6 +126,7 @@ Dedicated audio workflow exporting audio directly to high-bitrate 320kbps MP3, 2
 ---
 
 ### 4. Welcome & Capabilities Overview Screen
+
 Material-inspired 8-card launch overview introducing new users to the bundled engines, supported resolutions, audio formats, and archiving capabilities.
 
 <p align="center">
@@ -131,6 +136,7 @@ Material-inspired 8-card launch overview introducing new users to the bundled en
 ---
 
 ### 5. Distraction-Free Archiving Interface
+
 Clean, centered universal URL input view. No third-party advertisements, no promotional banners, and instant clipboard detection.
 
 <p align="center">
@@ -141,8 +147,8 @@ Clean, centered universal URL input view. No third-party advertisements, no prom
 
 ## 📥 Download & Installation
 
-1. Visit the [**Official ToriX Landing Page**](https://shaikhnafiz.github.io/torix/) or browse the [**GitHub Releases**](https://github.com/shaikhnafiz/torix/releases) page.
-2. Download the official installer: [**`ToriX-Setup-1.0.1.exe`**](https://github.com/shaikhnafiz/torix/releases/download/v1.0.1/ToriX-Setup-1.0.1.exe) (~139.39 MB).
+1. Visit the [**Official ToriX Landing Page**](https://shaikhnafiz.github.io/torix/) or browse the [**Latest GitHub Release**](https://github.com/shaikhnafiz/torix/releases/latest) page.
+2. Download the official installer from [**GitHub Releases (Latest)**](https://github.com/shaikhnafiz/torix/releases/latest) — current release: **`ToriX-Setup-1.0.2.exe`** (~139.39 MB).
 3. Run the installer wizard and follow the setup steps (select install folder and optional desktop shortcut).
 4. Launch **ToriX**, paste any media link, and archive your content!
 
@@ -150,12 +156,12 @@ Clean, centered universal URL input view. No third-party advertisements, no prom
 
 ## 💻 System Requirements
 
-| Requirement | Minimum / Recommended Specification |
-|:--- |:--- |
-| **Operating System** | Windows 10 or Windows 11 (64-bit) |
-| **Processor** | 64-bit Intel or AMD processor (x64) |
-| **Storage Space** | ~400 MB free disk space (includes bundled extraction engines) |
-| **Internet Connection** | Active broadband connection for streaming media fetching |
+| Requirement             | Minimum / Recommended Specification                           |
+|:----------------------- |:------------------------------------------------------------- |
+| **Operating System**    | Windows 10 or Windows 11 (64-bit)                             |
+| **Processor**           | 64-bit Intel or AMD processor (x64)                           |
+| **Storage Space**       | ~400 MB free disk space (includes bundled extraction engines) |
+| **Internet Connection** | Active broadband connection for streaming media fetching      |
 
 ---
 
@@ -170,7 +176,6 @@ ToriX is distributed as **Proprietary Closed-Source Freeware**. Free for persona
   - It is distributed completely free of charge without ads, wrappers, or paywalls.
   - It retains the exact original "ToriX" name, branding, and credit to [Shaikh Mohammad Nafiz](https://github.com/shaikhnafiz/torix).
 - **Brand & UI Protection:** The ToriX name, logo, custom artwork, and user interface (UI/UX) design are created by Shaikh Mohammad Nafiz. Please do not copy, clone, or rebrand the ToriX name, logo, or visual design as your own product.
-
 
 ---
 
