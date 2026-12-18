@@ -3,15 +3,26 @@
 *.msi
 *.zip
 *.tar.gz
+*.blockmap
+latest.yml
 dist/
+dist-electron/
 build/
 release/
 releases/
 out/
+release_ready/
+source/node_modules/
+source/dist/
+source/dist-electron/
+source/release/
+source/release_ready/
+source/release-ready/
+source/dist-release/
+
 
 # Node / Dependencies
 node_modules/
-package-lock.json
 
 # IDE / OS metadata
 .vscode/

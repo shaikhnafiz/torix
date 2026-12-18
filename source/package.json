@@ -1,0 +1,102 @@
+{
+  "name": "torix",
+  "version": "1.0.2",
+  "description": "ToriX - Universal Media Downloader",
+  "author": "Shaikh Mohammad Nafiz",
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "dev:vite": "vite",
+    "dev:electron": "wait-on tcp:5173 && node scripts/launch-electron.js",
+    "dev": "concurrently -k \"npm run dev:vite\" \"npm run build:electron:watch\" \"npm run dev:electron\"",
+    "build:vite": "vite build",
+    "build:electron": "tsc -p tsconfig.electron.json",
+    "build:electron:watch": "tsc -p tsconfig.electron.json --watch --preserveWatchOutput",
+    "build:icon": "node scripts/build-icon.js",
+    "build": "npm run build:vite && npm run build:electron",
+    "dist": "npm run build && electron-builder --win --x64",
+    "dist:fast": "electron-builder --win --x64",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.electron.json --noEmit",
+    "start": "node scripts/launch-electron.js"
+  },
+  "build": {
+    "appId": "com.shaikhnafiz.torix",
+    "productName": "ToriX",
+    "copyright": "Copyright © 2026 Shaikh Mohammad Nafiz",
+    "asar": true,
+    "directories": {
+      "output": "dist-release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "bin",
+        "to": "bin",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "asarUnpack": [
+      "bin/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "signtoolOptions": {
+        "publisherName": "Shaikh Mohammad Nafiz"
+      },
+      "verifyUpdateCodeSignature": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "ToriX",
+      "artifactName": "ToriX-Setup-${version}.${ext}"
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "shaikhnafiz",
+        "repo": "ToriX"
+      }
+    ]
+  },
+  "dependencies": {
+    "@fontsource/outfit": "^5.3.0",
+    "@fontsource/plus-jakarta-sans": "^5.1.1",
+    "electron-updater": "^6.8.11",
+    "lucide-react": "^1.16.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "concurrently": "^9.1.0",
+    "cross-env": "^7.0.3",
+    "electron": "^33.2.1",
+    "electron-builder": "^26.18.0",
+    "png-to-ico": "^3.0.2",
+    "postcss": "^8.4.49",
+    "sharp": "^0.35.5",
+    "tailwindcss": "^3.4.16",
+    "typescript": "^5.7.2",
+    "wait-on": "^8.0.1"
+  }
+}

@@ -1,0 +1,105 @@
+@import '@fontsource/plus-jakarta-sans/400.css';
+@import '@fontsource/plus-jakarta-sans/500.css';
+@import '@fontsource/plus-jakarta-sans/600.css';
+@import '@fontsource/plus-jakarta-sans/700.css';
+@import '@fontsource/plus-jakarta-sans/800.css';
+@import '@fontsource/outfit/400.css';
+@import '@fontsource/outfit/500.css';
+@import '@fontsource/outfit/600.css';
+@import '@fontsource/outfit/700.css';
+@import '@fontsource/outfit/800.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', 'Outfit', system-ui, -apple-system, sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+  background-color: #FAF7F2;
+  color: #1E1B18;
+}
+
+input, textarea {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+/* Draggable regions */
+.drag-region {
+  -webkit-app-region: drag;
+}
+
+.no-drag {
+  -webkit-app-region: no-drag;
+}
+
+/* Global Invisible Scrollbars (Keep Scrolling Fully Functional) */
+::-webkit-scrollbar {
+  display: none !important;
+  width: 0px !important;
+  height: 0px !important;
+}
+
+* {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none !important;
+  width: 0px !important;
+  height: 0px !important;
+}
+
+/* Ambient Float Animations for Studio Canvas Doodles */
+@keyframes studioFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float-1 {
+  animation: studioFloat 7s ease-in-out infinite;
+}
+
+.animate-float-2 {
+  animation: studioFloat 7s ease-in-out 0.9s infinite;
+}
+
+.animate-float-3 {
+  animation: studioFloat 7s ease-in-out 1.8s infinite;
+}
+
+.animate-float-4 {
+  animation: studioFloat 7s ease-in-out 2.7s infinite;
+}
+
+.animate-float-5 {
+  animation: studioFloat 7s ease-in-out 3.6s infinite;
+}
+
+.animate-float-6 {
+  animation: studioFloat 7s ease-in-out 4.5s infinite;
+}
+
+.animate-float-7 {
+  animation: studioFloat 7s ease-in-out 5.4s infinite;
+}
+
+.animate-float-8 {
+  animation: studioFloat 7s ease-in-out 6.3s infinite;
+}
