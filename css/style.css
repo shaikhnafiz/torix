@@ -172,22 +172,26 @@ button {
    Navigation Bar (Header - Full Width)
    -------------------------------------------------------------------------- */
 .site-header {
-  position: sticky;
+  position: fixed;
   top: 0;
+  left: 0;
+  right: 0;
   z-index: 1000;
   width: 100%;
-  background-color: rgba(244, 239, 232, 0.92);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid var(--border-subtle);
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: none;
+  box-shadow: none;
   padding-left: var(--page-pad);
   padding-right: var(--page-pad);
-  transition: all var(--transition-base);
+  transition: background-color var(--transition-base), box-shadow var(--transition-base);
 }
 
 .site-header.scrolled {
-  background-color: rgba(244, 239, 232, 0.98);
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  background-color: rgba(244, 239, 232, 0.96);
+  border-bottom: 1px solid var(--border-subtle);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
 }
 
 .nav-container {
@@ -232,10 +236,15 @@ button {
 .nav-link {
   font-size: 0.9375rem;
   font-weight: 600;
-  color: var(--text-secondary);
+  color: #241c18;
+  text-shadow: 0 1px 10px rgba(255, 244, 230, 0.55);
   position: relative;
   padding: 6px 0;
   transition: color var(--transition-fast);
+}
+
+.site-header.scrolled .nav-link {
+  text-shadow: none;
 }
 
 .nav-link:hover {
@@ -402,31 +411,53 @@ button {
 }
 
 /* --------------------------------------------------------------------------
-   Hero Section (Warm Cream-Stone: #F4EFE8)
+   Hero Section (Static Sunset / Afternoon Landscape Theme)
    -------------------------------------------------------------------------- */
 .hero-section {
   background-color: var(--bg-hero);
-  padding-top: 160px; /* Generous clearance for fixed navbar (76px height + 84px clean gap) */
-  padding-bottom: 96px;
+  padding-top: 96px; /* Clears fixed 76px transparent navbar cleanly */
+  padding-bottom: 40px;
   position: relative;
-  overflow: visible; /* Prevent any top ascender clipping */
+  overflow: hidden;
+  isolation: isolate;
 }
 
-.hero-ambient-glow {
+.hero-bg-layer {
   position: absolute;
-  top: -120px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 1000px;
-  height: 650px;
-  background: radial-gradient(circle, rgba(235, 175, 135, 0.24) 0%, rgba(244, 239, 232, 0) 70%);
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
   pointer-events: none;
-  z-index: 0;
+}
+
+.hero-bg-sunset {
+  background-image: url('../torix-images/hero-sunset.webp');
+  z-index: 1;
+}
+
+.hero-bottom-fade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 84px;
+  background: linear-gradient(
+    to bottom,
+    rgba(244, 239, 232, 0) 0%,
+    rgba(244, 239, 232, 0.38) 55%,
+    var(--bg-hero) 100%
+  );
+  pointer-events: none;
+  z-index: 2;
 }
 
 .hero-content {
   position: relative;
-  z-index: 1;
+  z-index: 5;
   text-align: center;
   max-width: 920px;
   margin: 0 auto;
@@ -438,24 +469,28 @@ button {
   font-weight: 800;
   letter-spacing: -0.03em;
   line-height: 1.14; /* Generous line-height so top ascenders are never cut off */
-  color: var(--text-primary);
-  margin-bottom: 22px;
+  color: #241c18;
+  text-shadow: 0 1px 12px rgba(255, 244, 230, 0.45);
+  margin-bottom: 14px;
   overflow: visible;
 }
 
 .hero-headline .text-gradient {
-  background: var(--accent-gradient);
+  background: linear-gradient(135deg, #9a3412 0%, #c2410c 50%, #ea580c 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  text-shadow: none;
+  filter: drop-shadow(0 2px 10px rgba(255, 244, 230, 0.45));
 }
 
 .hero-subtitle {
   font-size: clamp(1.0625rem, 2vw, 1.25rem);
-  color: var(--text-secondary);
-  line-height: 2.3;
+  color: #2b211b;
+  text-shadow: 0 1px 10px rgba(255, 244, 230, 0.5);
+  line-height: 1.9;
   max-width: 860px;
-  margin: 0 auto 36px auto;
-  font-weight: 400;
+  margin: 0 auto 24px auto;
+  font-weight: 500;
 }
 
 .hero-subtitle-lead {
@@ -490,7 +525,7 @@ button {
   height: 52px;
   border-radius: 50%;
   margin-left: -14px;
-  box-shadow: 0 0 0 3px var(--bg-hero), 0 4px 12px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.85), 0 4px 12px rgba(0, 0, 0, 0.16);
   position: relative;
   transition: transform 0.2s ease, z-index 0.2s ease, box-shadow 0.2s ease;
   overflow: hidden;
@@ -506,7 +541,7 @@ button {
 .platform-avatar:hover {
   transform: translateY(-3px) scale(1.08);
   z-index: 10;
-  box-shadow: 0 0 0 3px var(--bg-hero), 0 6px 18px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.95), 0 6px 18px rgba(0, 0, 0, 0.24);
 }
 
 .platform-avatar svg {
@@ -521,8 +556,8 @@ button {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 16px;
-  margin-bottom: 56px;
+  gap: 12px;
+  margin-bottom: 32px;
 }
 
 .hero-cta-buttons {
@@ -607,8 +642,9 @@ button {
   align-items: center;
   gap: 16px;
   font-size: 0.8125rem;
-  color: var(--text-tertiary);
-  font-weight: 500;
+  color: #2b211b;
+  text-shadow: 0 1px 10px rgba(255, 244, 230, 0.55);
+  font-weight: 600;
   flex-wrap: wrap;
   justify-content: center;
 }
@@ -622,24 +658,58 @@ button {
 .hero-meta-details .dot-sep {
   width: 4px;
   height: 4px;
-  background-color: var(--border-medium);
+  background-color: rgba(43, 33, 27, 0.45);
   border-radius: 50%;
 }
 
-/* Dominant Enlarged Hero Visual (width: 92vw; max-width: 1380px) */
+/* Proportional Floating App Mockup Showcase (880px max-width, realistic tablet/iPad bezel) */
 .hero-visual-wrapper {
-  width: 92vw;
-  max-width: 1380px;
+  width: 100%;
+  max-width: 880px;
   margin: 0 auto;
+  padding: 0 16px;
   position: relative;
-  z-index: 1;
+  z-index: 5;
+}
+
+.hero-visual-wrapper .screenshot-frame {
+  position: relative;
+  border-radius: 24px;
+  padding: 14px;
+  background: linear-gradient(145deg, #27272a 0%, #111113 100%);
+  border: 1.5px solid rgba(255, 255, 255, 0.22);
+  box-shadow:
+    0 30px 70px -14px rgba(32, 16, 8, 0.45),
+    0 12px 28px -8px rgba(32, 16, 8, 0.28),
+    0 0 0 1px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+.hero-visual-wrapper .screenshot-frame::before {
+  content: '';
+  position: absolute;
+  top: 4.5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #3f3f46 0%, #09090b 75%);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.hero-visual-wrapper .screenshot-frame img {
+  border-radius: 11px;
+  transform: scale(1.006);
 }
 
 /* --------------------------------------------------------------------------
    Highlights Ribbon
    -------------------------------------------------------------------------- */
 .ribbon-section {
-  padding-top: 0;
+  padding-top: 24px;
   padding-bottom: 40px;
   background-color: var(--bg-hero);
 }
@@ -2288,15 +2358,20 @@ button {
 
   /* Hero Section */
   .hero-section {
-    padding-top: 120px; /* Generous gap below 68px mobile header */
-    padding-bottom: 56px;
-    overflow: visible;
+    padding-top: 108px; /* Clears fixed 68px mobile header cleanly */
+    padding-bottom: 44px;
+    padding-left: 16px;
+    padding-right: 16px;
+    overflow: hidden;
   }
 
-  .hero-ambient-glow {
-    width: 100vw;
-    height: 350px;
-    top: -50px;
+  .hero-bg-layer {
+    background-size: cover;
+    background-position: center bottom;
+  }
+
+  .hero-bottom-fade {
+    height: 80px;
   }
 
   .hero-headline {
@@ -2332,7 +2407,7 @@ button {
     width: 40px;
     height: 40px;
     margin-left: -10px;
-    box-shadow: 0 0 0 2.5px var(--bg-hero), 0 2px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 0 0 2.5px rgba(255, 255, 255, 0.85), 0 2px 8px rgba(0, 0, 0, 0.14);
     padding: 0;
     background-color: transparent;
   }
@@ -2400,9 +2475,25 @@ button {
 
   /* Fluid Hero Screenshot */
   .hero-visual-wrapper {
-    width: calc(100% - 32px);
+    width: 100%;
     max-width: 100%;
+    padding: 0;
     margin: 0 auto;
+  }
+
+  .hero-visual-wrapper .screenshot-frame {
+    border-radius: 18px;
+    padding: 9px;
+  }
+
+  .hero-visual-wrapper .screenshot-frame::before {
+    top: 2.5px;
+    width: 4px;
+    height: 4px;
+  }
+
+  .hero-visual-wrapper .screenshot-frame img {
+    border-radius: 10px;
   }
 
   .screenshot-frame {
