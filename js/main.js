@@ -20,53 +20,83 @@ document.addEventListener('DOMContentLoaded', () => {
   let activeDownloadUrl = FALLBACK_DOWNLOAD_URL;
 
   // -------------------------------------------------------------------------
-  // 1. Live GitHub Star Counter with LocalStorage Caching & Graceful Fallback
+  // 1. Live GitHub Star Counter with 30-Min LocalStorage Cache & Instant Display
   // -------------------------------------------------------------------------
+  const formatStarCount = (count) => {
+    if (typeof count !== 'number' || !Number.isFinite(count) || count < 0) {
+      return '★';
+    }
+    if (count >= 1000) {
+      return (count / 1000).toFixed(1) + 'k';
+    }
+    return count.toString();
+  };
+
   const initGitHubStars = () => {
     const starCountEl = document.getElementById('github-star-count');
     if (!starCountEl) return;
 
     const CACHE_KEY = 'torix_github_stars';
     const CACHE_TIME_KEY = 'torix_github_stars_time';
-    const ONE_HOUR = 60 * 60 * 1000;
+    const CACHE_DURATION_MS = 30 * 60 * 1000; // 30 minutes
+    const FALLBACK_STAR_TEXT = '★';
 
-    // Check cached value first
-    const cachedStars = localStorage.getItem(CACHE_KEY);
-    const cachedTime = localStorage.getItem(CACHE_TIME_KEY);
+    let cachedCount = null;
+    let isCacheFresh = false;
     const now = Date.now();
 
-    if (cachedStars && cachedTime && (now - parseInt(cachedTime, 10)) < ONE_HOUR) {
-      starCountEl.textContent = formatStarCount(parseInt(cachedStars, 10));
+    try {
+      const rawStars = localStorage.getItem(CACHE_KEY);
+      const rawTime = localStorage.getItem(CACHE_TIME_KEY);
+      if (rawStars !== null) {
+        const parsedStars = parseInt(rawStars, 10);
+        if (Number.isFinite(parsedStars) && parsedStars >= 0) {
+          cachedCount = parsedStars;
+        }
+      }
+      if (cachedCount !== null && rawTime !== null) {
+        const parsedTime = parseInt(rawTime, 10);
+        if (Number.isFinite(parsedTime) && (now - parsedTime) < CACHE_DURATION_MS) {
+          isCacheFresh = true;
+        }
+      }
+    } catch (e) {
+      // Ignore storage access errors in restricted contexts
     }
 
-    // Fetch fresh count from GitHub REST API
-    fetch(`https://api.github.com/repos/${REPO_PATH}`)
+    // Immediately display cached count (or clean fallback) so badge never flickers/hides
+    starCountEl.textContent = cachedCount !== null
+      ? formatStarCount(cachedCount)
+      : FALLBACK_STAR_TEXT;
+
+    // Only fetch from GitHub API when cache is missing or expired
+    if (isCacheFresh) {
+      return;
+    }
+
+    fetch(`https://api.github.com/repos/${REPO_PATH}`, {
+      headers: { Accept: 'application/vnd.github+json' }
+    })
       .then(res => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.json();
       })
       .then(data => {
-        if (typeof data.stargazers_count === 'number') {
+        if (data && typeof data.stargazers_count === 'number' && Number.isFinite(data.stargazers_count)) {
           const stars = data.stargazers_count;
           starCountEl.textContent = formatStarCount(stars);
-          localStorage.setItem(CACHE_KEY, stars.toString());
-          localStorage.setItem(CACHE_TIME_KEY, now.toString());
+          try {
+            localStorage.setItem(CACHE_KEY, stars.toString());
+            localStorage.setItem(CACHE_TIME_KEY, Date.now().toString());
+          } catch (e) {
+            // Ignore storage write errors
+          }
         }
       })
       .catch(err => {
-        // In case of rate limit or offline, fallback to cache or clean default
-        if (!cachedStars) {
-          starCountEl.textContent = '★';
-        }
-        console.info('ToriX: GitHub Star fetch note (using fallback):', err.message);
+        // Keep displaying the cached or fallback value on 403/network failure
+        console.info('ToriX: GitHub Star fetch note (keeping cached/fallback value):', err.message);
       });
-  };
-
-  const formatStarCount = (count) => {
-    if (count >= 1000) {
-      return (count / 1000).toFixed(1) + 'k';
-    }
-    return count.toString();
   };
 
   // -------------------------------------------------------------------------
