@@ -167,15 +167,10 @@ Clean, centered universal URL input view. No third-party advertisements, no prom
 
 ## 📜 Freeware License Terms & Copyright
 
-ToriX is distributed as **Proprietary Closed-Source Freeware**. Free for personal, educational, and commercial end-user media archiving.
+This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)** — see the [LICENSE](LICENSE) file for details.
 
 - **Author & Copyright Holder:** [Shaikh Mohammad Nafiz](https://github.com/shaikhnafiz)
-- **Full Legal Agreement:** [LICENSE.txt](LICENSE.txt)
-- **Non-Commercial Use:** ToriX is created as a free community utility. No one is permitted to sell, rent, charge fees for, or monetize the ToriX installer or software in any form.
-- **Free Redistribution:** You are welcome to freely share, mirror, or redistribute the unmodified official ToriX installer anywhere (websites, forums, software directories, or among friends), provided that:
-  - It is distributed completely free of charge without ads, wrappers, or paywalls.
-  - It retains the exact original "ToriX" name, branding, and credit to [Shaikh Mohammad Nafiz](https://github.com/shaikhnafiz/torix).
-- **Brand & UI Protection:** The ToriX name, logo, custom artwork, and user interface (UI/UX) design are created by Shaikh Mohammad Nafiz. Please do not copy, clone, or rebrand the ToriX name, logo, or visual design as your own product.
+- **Brand & Artwork:** The code is open-source under GPL-3.0, but the **ToriX** name, logo, and custom artwork belong to Shaikh Mohammad Nafiz. If you fork or modify this project, please use a different name and branding to avoid confusion with the official release.
 
 ---
 
