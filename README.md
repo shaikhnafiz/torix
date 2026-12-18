@@ -24,7 +24,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0078D4?style=flat-square&logo=windows" alt="Platform" />
   <img src="https://img.shields.io/badge/VirusTotal-0%2F60%20Clean%20(Verified)-059669?style=flat-square&logo=virustotal" alt="VirusTotal Clean" />
-  <img src="https://img.shields.io/badge/License-Proprietary%20Freeware-2E6F40?style=flat-square" alt="License" />
+  <img src="https://img.shields.io/badge/License-GPL--3.0-2E6F40?style=flat-square" alt="License: GPL-3.0" />
   <img src="https://img.shields.io/badge/Engines-yt--dlp%20%2B%20FFmpeg-5856D6?style=flat-square" alt="Engines" />
   <img src="https://img.shields.io/badge/Telemetry-100%25%20Ad--Free%20%26%20Private-059669?style=flat-square" alt="Private" />
 </p>
@@ -165,12 +165,17 @@ Clean, centered universal URL input view. No third-party advertisements, no prom
 
 ---
 
-## 📜 Freeware License Terms & Copyright
+## 📜 License & Copyright
 
 This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)** — see the [LICENSE](LICENSE) file for details.
 
 - **Author & Copyright Holder:** [Shaikh Mohammad Nafiz](https://github.com/shaikhnafiz)
-- **Brand & Artwork:** The code is open-source under GPL-3.0, but the **ToriX** name, logo, and custom artwork belong to Shaikh Mohammad Nafiz. If you fork or modify this project, please use a different name and branding to avoid confusion with the official release.
+- **Brand & Artwork Notice:** The source code is open-source under GPL-3.0, while the **ToriX** name, logo, and custom artwork belong to Shaikh Mohammad Nafiz. If you fork or modify this project, please use a different name and branding to avoid confusion with the official release.
+
+### Third-Party Tools
+
+- **`yt-dlp`** — [The Unlicense](https://github.com/yt-dlp/yt-dlp)
+- **`FFmpeg`** — [LGPL / GPL](https://ffmpeg.org) (depending on the bundled build)
 
 ---
 

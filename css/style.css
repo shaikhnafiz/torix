@@ -435,7 +435,7 @@ button {
 }
 
 .hero-bg-sunset {
-  background-image: url('../torix-images/hero-sunset.webp');
+  background-image: url('../torix-images/hero-sunset.webp?v=1.0.2');
   z-index: 1;
 }
 
