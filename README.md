@@ -22,11 +22,16 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0078D4?style=flat-square&logo=windows" alt="Platform" />
-  <img src="https://img.shields.io/badge/VirusTotal-0%2F60%20Clean%20(Verified)-059669?style=flat-square&logo=virustotal" alt="VirusTotal Clean" />
-  <img src="https://img.shields.io/badge/License-GPL--3.0-2E6F40?style=flat-square" alt="License: GPL-3.0" />
-  <img src="https://img.shields.io/badge/Engines-yt--dlp%20%2B%20FFmpeg-5856D6?style=flat-square" alt="Engines" />
-  <img src="https://img.shields.io/badge/Telemetry-100%25%20Ad--Free%20%26%20Private-059669?style=flat-square" alt="Private" />
+  <a href="https://github.com/shaikhnafiz/torix">
+    <img src="https://img.shields.io/github/downloads/shaikhnafiz/torix/total?style=flat&logo=github&color=brightgreen" alt="Downloads" />
+  </a>
+  <a href="https://github.com/shaikhnafiz/torix">
+    <img src="https://img.shields.io/github/license/shaikhnafiz/torix?style=flat&logo=github" alt="License" />
+  </a>
+  <a href="https://github.com/shaikhnafiz/torix">
+    <img src="https://img.shields.io/github/stars/shaikhnafiz/torix?style=flat&logo=github&color=yellow" alt="Stars" />
+  </a>
+  <img src="https://img.shields.io/badge/Open%20Source-%E2%9D%A4-red?style=plastic" alt="Open Source" />
 </p>
 
 ---
