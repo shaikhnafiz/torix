@@ -1,44 +1,28 @@
 <p align="center">
-  <img src="torix-branding/Torix_logo.svg" alt="ToriX Logo" width="130" />
-  <br />
-  <img src="torix-branding/Wordmark_Torix.svg" alt="ToriX Wordmark" width="220" />
+  <!-- 👇 IMAGE 1: Replace src="..." below with your image URL or ./assets/file.png -->
+  <img src="torix-branding/Torix_logo.svg" alt="ToriX Logo" width="12%" />
 </p>
 
 <p align="center">
-  <b>Universal Desktop Media Archiver for Windows</b><br />
-  <i>100% Ad-Free • Forever Free Utility • Bit-Perfect 8K Video & High-Quality Audio Extraction</i>
+  <strong>Universal Desktop Media Archiver for Windows</strong><br /><em>100% Ad-Free • Forever Free Utility • Bit-Perfect 8K Video &amp; High-Quality Audio Extraction</em>
 </p>
 
 <p align="center">
-  <a href="https://shaikhnafiz.github.io/torix/">
-    <img src="https://img.shields.io/badge/Official%20Website-shaikhnafiz.github.io%2Ftorix-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Website" />
-  </a>
-  <a href="https://github.com/shaikhnafiz/torix/releases/latest">
-    <img src="https://img.shields.io/badge/Download-Latest%20Windows%20Setup%20(139.39MB)-D96B43?style=for-the-badge&logo=windows&logoColor=white" alt="Download Latest Windows Setup" />
-  </a>
-  <a href="https://github.com/shaikhnafiz/torix/releases/latest">
-    <img src="https://img.shields.io/github/v/release/shaikhnafiz/torix?style=for-the-badge&logo=github&logoColor=white&color=1E1B18&label=Latest%20Release" alt="Latest Release" />
-  </a>
+  <a href="https://shaikhnafiz.github.io/torix/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Official_Website-shaikhnafiz.github.io%2Ftorix-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Website" /></a>
+  <a href="https://github.com/shaikhnafiz/torix/releases/latest" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Download-Latest_Windows_Setup_(139.39MB)-D96B43?style=for-the-badge&logo=windows&logoColor=white" alt="Download Latest Windows Setup" /></a>
+  <a href="https://github.com/shaikhnafiz/torix/releases/latest" target="_blank" rel="noreferrer"><img src="https://img.shields.io/github/v/release/shaikhnafiz/torix?style=for-the-badge&logo=github&logoColor=white&color=1E1B18&label=Latest%20Release" alt="Latest Release" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/shaikhnafiz/torix">
-    <img src="https://img.shields.io/github/downloads/shaikhnafiz/torix/total?style=flat&logo=github&color=brightgreen" alt="Downloads" />
-  </a>
-  <a href="https://github.com/shaikhnafiz/torix">
-    <img src="https://img.shields.io/github/license/shaikhnafiz/torix?style=flat&logo=github" alt="License" />
-  </a>
-  <a href="https://github.com/shaikhnafiz/torix">
-    <img src="https://img.shields.io/github/stars/shaikhnafiz/torix?style=flat&logo=github&color=yellow" alt="Stars" />
-  </a>
-  <img src="https://img.shields.io/badge/Open%20Source-%E2%9D%A4-red?style=plastic" alt="Open Source" />
+  <a href="https://github.com/shaikhnafiz/torix" target="_blank" rel="noreferrer"><img src="https://img.shields.io/github/downloads/shaikhnafiz/torix/total?style=flat&logo=github&color=brightgreen" alt="Downloads" /></a>
+  <a href="https://github.com/shaikhnafiz/torix" target="_blank" rel="noreferrer"><img src="https://img.shields.io/github/license/shaikhnafiz/torix?style=flat&logo=github" alt="License" /></a>
+  <a href="https://github.com/shaikhnafiz/torix" target="_blank" rel="noreferrer"><img src="https://img.shields.io/github/stars/shaikhnafiz/torix?style=flat&logo=github&color=yellow" alt="Stars" /></a>
+  <img src="https://img.shields.io/badge/Open_Source-%E2%9D%A4-red?style=plastic" alt="Open Source" />
 </p>
 
 ---
 
-> [!IMPORTANT]
-> **A note on fair use:**
-> ToriX is a personal-archiving tool. Downloading content may violate a platform's terms of service — only download what you have the right to keep, and be excellent to creators.
+> [!IMPORTANT] **A note on fair use:** ToriX is a personal-archiving tool. Downloading content may violate a platform's terms of service — only download what you have the right to keep, and be excellent to creators.
 
 ---
 
@@ -59,28 +43,22 @@ User trust and software transparency are our highest priorities. Every official 
 - **100% Virus & Malware-Free:** Scanned across 60 industry-leading antivirus engines with **0 detections**.
 - **No Bundled Software:** Zero third-party installers, adware, tracking scripts, or analytics telemetry.
 - **Independent Verification:** Verify the live scan report directly on VirusTotal anytime:  
-  👉 **[View Live VirusTotal Analysis Report for v1.0.2 ↗](https://www.virustotal.com/gui/file/45a730a46fbde9fc48a4d9b1d3c1fd4be16900f4446aec84dee6beb0558451a9/detection)**
-
-<p align="center">
-  <a href="https://www.virustotal.com/gui/file/e24558e1ce1a249b7b15cea986a757a52b67e381422427272c15427f541693b2/detection">
-    <img src="torix-images/VirusTotal_Scan_report_ToriX_Universal_Media_downloader.png" alt="Official VirusTotal Scan Report for ToriX Universal Media Downloader v1.0.1" width="95%" />
-  </a>
-</p>
+👉 **[View Live VirusTotal Analysis Report for v1.0.2 ↗](https://www.virustotal.com/gui/file/45a730a46fbde9fc48a4d9b1d3c1fd4be16900f4446aec84dee6beb0558451a9/detection)**
 
 ### Official Cryptographic Checksum (v1.0.2)
 
-| File Name                   | File Size     | VirusTotal Result | SHA-256 Cryptographic Checksum                                     |
-|:--------------------------- |:------------- |:----------------- |:------------------------------------------------------------------ |
-| **`ToriX-Setup-1.0.2.exe`** | **139.39 MB** | **0 / 60 Clean**  | `45a730a46fbde9fc48a4d9b1d3c1fd4be16900f4446aec84dee6beb0558451a9` |
+| File Name | File Size | VirusTotal Result | SHA-256 Cryptographic Checksum |
+| --- | --- | --- | --- |
+| `ToriX-Setup-1.0.2.exe` | **139.39 MB** | **0 / 60 Clean** | `45a730a46fbde9fc48a4d9b1d3c1fd4be16900f4446aec84dee6beb0558451a9` |
 
 #### Verify in Windows PowerShell:
 
 ```powershell
 Get-FileHash ToriX-Setup-1.0.2.exe -Algorithm SHA256
+
 ```
 
-> [!NOTE]
-> **Windows SmartScreen Notice:** ToriX is an independent, 100% free community project. Because commercial code-signing certificates cost hundreds of dollars annually, Microsoft Defender SmartScreen may display a generic *"Unknown Publisher"* warning. Click **"More info"** and then **"Run anyway"** to proceed. As confirmed by the 0/60 clean VirusTotal scan and matching SHA-256 checksum, the installer is completely safe and unmodified.
+> [!NOTE] **Windows SmartScreen Notice:** ToriX is an independent, 100% free community project. Because commercial code-signing certificates cost hundreds of dollars annually, Microsoft Defender SmartScreen may display a generic *"Unknown Publisher"* warning. Click **"More info"** and then **"Run anyway"** to proceed. As confirmed by the 0/60 clean VirusTotal scan and matching SHA-256 checksum, the installer is completely safe and unmodified.
 
 ---
 
@@ -105,6 +83,7 @@ Get-FileHash ToriX-Setup-1.0.2.exe -Algorithm SHA256
 Universal media fetcher featuring video/audio format toggling, granular resolution selection (from 8K down to 360p), custom file naming, embedded thumbnail extraction, and subtitle script options.
 
 <p align="center">
+  <!-- 👇 IMAGE 1: Replace src="..." below with your image URL or ./assets/file.png -->
   <img src="torix-images/ToriX_SingelVideo_Downloader_Page.png" alt="ToriX Single Video Downloader Screen" width="95%" />
 </p>
 
@@ -115,6 +94,7 @@ Universal media fetcher featuring video/audio format toggling, granular resoluti
 Automated multi-video series detection that groups items into cleanly organized subfolders, applies batch resolution presets in one click, and offers selective checkbox toggling with real-time selection counters.
 
 <p align="center">
+  <!-- 👇 IMAGE 1: Replace src="..." below with your image URL or ./assets/file.png -->
   <img src="torix-images/Torix_PlayListDownload_page.png" alt="ToriX Smart Playlist Queue Screen" width="95%" />
 </p>
 
@@ -125,6 +105,7 @@ Automated multi-video series detection that groups items into cleanly organized 
 Dedicated audio workflow exporting audio directly to high-bitrate 320kbps MP3, 256kbps, 192kbps, or Original Source (M4A/Opus) with embedded high-resolution album cover artwork.
 
 <p align="center">
+  <!-- 👇 IMAGE 1: Replace src="..." below with your image URL or ./assets/file.png -->
   <img src="torix-images/ToriX_AudioDownload_page.png" alt="ToriX Audio Extraction Screen" width="95%" />
 </p>
 
@@ -135,6 +116,7 @@ Dedicated audio workflow exporting audio directly to high-bitrate 320kbps MP3, 2
 Material-inspired 8-card launch overview introducing new users to the bundled engines, supported resolutions, audio formats, and archiving capabilities.
 
 <p align="center">
+  <!-- 👇 IMAGE 1: Replace src="..." below with your image URL or ./assets/file.png -->
   <img src="torix-images/ToriX_Welcome_Page.png" alt="ToriX Welcome Screen" width="95%" />
 </p>
 
@@ -145,6 +127,7 @@ Material-inspired 8-card launch overview introducing new users to the bundled en
 Clean, centered universal URL input view. No third-party advertisements, no promotional banners, and instant clipboard detection.
 
 <p align="center">
+  <!-- 👇 IMAGE 1: Replace src="..." below with your image URL or ./assets/file.png -->
   <img src="torix-images/ToriX_Downloader_Page.png" alt="ToriX Distraction-Free Landing Screen" width="95%" />
 </p>
 
@@ -152,8 +135,8 @@ Clean, centered universal URL input view. No third-party advertisements, no prom
 
 ## 📥 Download & Installation
 
-1. Visit the [**Official ToriX Landing Page**](https://shaikhnafiz.github.io/torix/) or browse the [**Latest GitHub Release**](https://github.com/shaikhnafiz/torix/releases/latest) page.
-2. Download the official installer from [**GitHub Releases (Latest)**](https://github.com/shaikhnafiz/torix/releases/latest) — current release: **`ToriX-Setup-1.0.2.exe`** (~139.39 MB).
+1. Visit the **[Official ToriX Landing Page](https://shaikhnafiz.github.io/torix/)** or browse the **[Latest GitHub Release](https://github.com/shaikhnafiz/torix/releases/latest)** page.
+2. Download the official installer from **[GitHub Releases (Latest)](https://github.com/shaikhnafiz/torix/releases/latest)** — current release: `ToriX-Setup-1.0.2.exe` (~139.39 MB).
 3. Run the installer wizard and follow the setup steps (select install folder and optional desktop shortcut).
 4. Launch **ToriX**, paste any media link, and archive your content!
 
@@ -161,12 +144,12 @@ Clean, centered universal URL input view. No third-party advertisements, no prom
 
 ## 💻 System Requirements
 
-| Requirement             | Minimum / Recommended Specification                           |
-|:----------------------- |:------------------------------------------------------------- |
-| **Operating System**    | Windows 10 or Windows 11 (64-bit)                             |
-| **Processor**           | 64-bit Intel or AMD processor (x64)                           |
-| **Storage Space**       | ~400 MB free disk space (includes bundled extraction engines) |
-| **Internet Connection** | Active broadband connection for streaming media fetching      |
+| Requirement | Minimum / Recommended Specification |
+| --- | --- |
+| **Operating System** | Windows 10 or Windows 11 (64-bit) |
+| **Processor** | 64-bit Intel or AMD processor (x64) |
+| **Storage Space** | ~400 MB free disk space (includes bundled extraction engines) |
+| **Internet Connection** | Active broadband connection for streaming media fetching |
 
 ---
 
@@ -179,15 +162,11 @@ This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)**
 
 ### Third-Party Tools
 
-- **`yt-dlp`** — [The Unlicense](https://github.com/yt-dlp/yt-dlp)
-- **`FFmpeg`** — [LGPL / GPL](https://ffmpeg.org) (depending on the bundled build)
+- `yt-dlp` — [The Unlicense](https://github.com/yt-dlp/yt-dlp)
+- `FFmpeg` — [LGPL / GPL](https://ffmpeg.org) (depending on the bundled build)
 
 ---
 
 <p align="center">
-  <img src="torix-branding/Torix_Desktop_icon.svg" alt="ToriX Desktop Icon" width="48" height="48" />
-  <br />
-  Crafted with passion by <b><a href="https://github.com/shaikhnafiz">Shaikh Mohammad Nafiz</a></b>
-  <br />
-  <sub>Explore the official landing page at <a href="https://shaikhnafiz.github.io/torix/">shaikhnafiz.github.io/torix</a></sub>
+  <br />Crafted with passion by <strong><a href="https://github.com/shaikhnafiz">Shaikh Mohammad Nafiz</a></strong><br />Explore the official landing page at <a href="https://shaikhnafiz.github.io/torix/">shaikhnafiz.github.io/torix</a>
 </p>
