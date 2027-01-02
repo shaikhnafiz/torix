@@ -306,18 +306,26 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const initWinGetCopy = () => {
     const WINGET_CMD = 'winget install ShaikhMohammadNafiz.ToriX';
+    const WINGET_CUSTOM_CMD = 'winget install ShaikhMohammadNafiz.ToriX --location "D:\\Apps\\ToriX"';
     const buttons = [
       {
         btn: document.getElementById('hero-winget-copy-btn'),
-        labelSelector: '.hero-winget-copy-label'
+        labelSelector: '.hero-winget-copy-label',
+        command: WINGET_CMD
       },
       {
         btn: document.getElementById('download-winget-copy-btn'),
-        labelSelector: '.download-winget-copy-label'
+        labelSelector: '.download-winget-copy-label',
+        command: WINGET_CMD
+      },
+      {
+        btn: document.getElementById('download-winget-custom-copy-btn'),
+        labelSelector: '.download-winget-custom-copy-label',
+        command: WINGET_CUSTOM_CMD
       }
     ];
 
-    buttons.forEach(({ btn, labelSelector }) => {
+    buttons.forEach(({ btn, labelSelector, command }) => {
       if (!btn) return;
       const labelEl = btn.querySelector(labelSelector);
       const originalLabel = labelEl ? labelEl.textContent : 'Copy';
@@ -325,7 +333,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       btn.addEventListener('click', async () => {
         try {
-          await copyTextToClipboard(WINGET_CMD);
+          await copyTextToClipboard(command);
           btn.classList.add('copied');
           if (labelEl) labelEl.textContent = 'Copied!';
 

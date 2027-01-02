@@ -76,7 +76,7 @@
     rel="stylesheet">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="./css/style.css?v=1.0.4">
+  <link rel="stylesheet" href="./css/style.css?v=1.0.5">
 </head>
 
 <body id="top">
@@ -1046,7 +1046,7 @@
                   <h3 class="dl-row-title">Installer Download</h3>
                   <span class="dl-recommended-badge">Recommended</span>
                 </div>
-                <p class="dl-row-desc">One-click Windows Setup Wizard with zero external dependencies.</p>
+                <p class="dl-row-desc">One-click Windows Setup Wizard with zero external dependencies — choose any drive or folder during setup.</p>
                 <div class="dl-trust-badges">
                   <span class="dl-trust-badge">
                     <!-- Windows logo 4-color mini -->
@@ -1057,6 +1057,12 @@
                       <rect x="12" y="12" width="11" height="11" fill="#FFB900"/>
                     </svg>
                     Windows 10 / 11 &nbsp;64-bit
+                  </span>
+                  <span class="dl-trust-badge">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+                    </svg>
+                    Custom Drive &amp; Folder
                   </span>
                 </div>
               </div>
@@ -1140,6 +1146,40 @@
                     <span class="dl-syn-pkg"> ShaikhMohammadNafiz.ToriX</span>
                   </code>
                 </div>
+                <!-- Optional custom drive / folder command -->
+                <div class="dl-terminal-alt">
+                  <div class="dl-terminal-alt-header">
+                    <span class="dl-terminal-alt-label">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+                      </svg>
+                      <span>Custom Drive / Folder (Optional)</span>
+                    </span>
+                    <button
+                      class="dl-terminal-copy-btn download-winget-custom-copy-btn"
+                      id="download-winget-custom-copy-btn"
+                      aria-label="Copy WinGet custom location install command to clipboard"
+                      tabindex="0"
+                    >
+                      <svg class="winget-copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="13" height="13" aria-hidden="true">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                      </svg>
+                      <svg class="winget-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13" aria-hidden="true">
+                        <polyline points="20 6 9 17 4 12"/>
+                      </svg>
+                      <span class="download-winget-custom-copy-label">Copy</span>
+                    </button>
+                  </div>
+                  <code class="dl-terminal-cmd dl-terminal-cmd-alt" id="download-winget-custom-cmd-text">
+                    <span class="dl-syn-prompt">&gt;</span>
+                    <span class="dl-syn-cmd"> winget</span>
+                    <span class="dl-syn-action"> install</span>
+                    <span class="dl-syn-pkg"> ShaikhMohammadNafiz.ToriX</span>
+                    <span class="dl-syn-flag"> --location</span>
+                    <span class="dl-syn-path"> "D:\Apps\ToriX"</span>
+                  </code>
+                </div>
               </div>
 
               <!-- Right: Windows logo header + 3-step guide -->
@@ -1164,11 +1204,11 @@
                 <ol class="dl-winget-steps" aria-label="WinGet installation steps">
                   <li class="dl-winget-step">
                     <span class="dl-winget-step-num">1</span>
-                    <span>Open <strong>Windows Terminal</strong> or <strong>PowerShell</strong>.</span>
+                    <span>Open <strong>Windows Terminal</strong>, <strong>PowerShell</strong>, or <strong>Command Prompt</strong>.</span>
                   </li>
                   <li class="dl-winget-step">
                     <span class="dl-winget-step-num">2</span>
-                    <span>Paste and run the command shown on the left.</span>
+                    <span>Paste and run the command (use <code>--location</code> to choose another drive or folder).</span>
                   </li>
                   <li class="dl-winget-step">
                     <span class="dl-winget-step-num">3</span>
@@ -1388,7 +1428,7 @@
   </div>
 
   <!-- Application Scripts -->
-  <script src="./js/main.js?v=1.0.3"></script>
+  <script src="./js/main.js?v=1.0.5"></script>
 </body>
 
 </html>

@@ -1866,6 +1866,11 @@ button {
   box-shadow: var(--shadow-xs);
 }
 
+.dl-trust-badge svg {
+  color: var(--accent-primary);
+  flex-shrink: 0;
+}
+
 .dl-row-action {
   display: flex;
   flex-direction: column;
@@ -2051,6 +2056,59 @@ button {
 
 .dl-syn-pkg {
   color: #F3EFEA;
+}
+
+.dl-syn-flag {
+  color: #C084FC;
+}
+
+.dl-syn-path {
+  color: #34D399;
+}
+
+.dl-terminal-alt {
+  background-color: #1C1815;
+  border-top: 1px solid #2F2A24;
+  padding: 13px 18px 15px 18px;
+}
+
+.dl-terminal-alt-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.dl-terminal-alt-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #B8AFA6;
+}
+
+.dl-terminal-alt-label svg {
+  color: #F59E0B;
+  flex-shrink: 0;
+}
+
+.dl-terminal-cmd-alt {
+  font-size: 0.8rem;
+  line-height: 1.55;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.dl-winget-step code {
+  font-family: 'JetBrains Mono', 'Consolas', monospace;
+  font-size: 0.82em;
+  padding: 1px 6px;
+  border-radius: 5px;
+  background-color: var(--bg-surface-inset);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
 }
 
 .dl-winget-header {
@@ -3105,11 +3163,19 @@ button {
     padding: 16px 14px;
   }
 
+  .dl-terminal-alt {
+    padding: 12px 14px 14px 14px;
+  }
+
   .dl-terminal-cmd {
     font-size: 0.76rem;
     white-space: normal;
     word-break: break-word;
     line-height: 1.55;
+  }
+
+  .dl-terminal-cmd-alt {
+    font-size: 0.74rem;
   }
 
   .dl-or-divider {
