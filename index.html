@@ -76,7 +76,7 @@
     rel="stylesheet">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="./css/style.css?v=1.0.5">
+  <link rel="stylesheet" href="./css/style.css?v=1.0.6">
 </head>
 
 <body id="top">
@@ -1058,12 +1058,6 @@
                     </svg>
                     Windows 10 / 11 &nbsp;64-bit
                   </span>
-                  <span class="dl-trust-badge">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
-                    </svg>
-                    Custom Drive &amp; Folder
-                  </span>
                 </div>
               </div>
 
@@ -1121,24 +1115,34 @@
                     <span class="dl-dot dl-dot-green"></span>
                   </span>
                   <span class="dl-terminal-label">Windows Terminal</span>
-                  <button
-                    class="dl-terminal-copy-btn download-winget-copy-btn"
-                    id="download-winget-copy-btn"
-                    aria-label="Copy WinGet install command to clipboard"
-                    tabindex="0"
-                  >
-                    <svg class="winget-copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="13" height="13" aria-hidden="true">
-                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
-                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
-                    </svg>
-                    <svg class="winget-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13" aria-hidden="true">
-                      <polyline points="20 6 9 17 4 12"/>
-                    </svg>
-                    <span class="download-winget-copy-label">Copy</span>
-                  </button>
+                  <span class="dl-terminal-bar-spacer" aria-hidden="true"></span>
                 </div>
-                <!-- Syntax-highlighted command body -->
+                <!-- Default install command -->
                 <div class="dl-terminal-body">
+                  <div class="dl-terminal-alt-header">
+                    <span class="dl-terminal-alt-label dl-terminal-default-label">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="4 17 10 11 4 5"/>
+                        <line x1="12" y1="19" x2="20" y2="19"/>
+                      </svg>
+                      <span>Default Install Location</span>
+                    </span>
+                    <button
+                      class="dl-terminal-copy-btn download-winget-copy-btn"
+                      id="download-winget-copy-btn"
+                      aria-label="Copy WinGet install command to clipboard"
+                      tabindex="0"
+                    >
+                      <svg class="winget-copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="13" height="13" aria-hidden="true">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                      </svg>
+                      <svg class="winget-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13" aria-hidden="true">
+                        <polyline points="20 6 9 17 4 12"/>
+                      </svg>
+                      <span class="download-winget-copy-label">Copy</span>
+                    </button>
+                  </div>
                   <code class="dl-terminal-cmd" id="download-winget-cmd-text">
                     <span class="dl-syn-prompt">&gt;</span>
                     <span class="dl-syn-cmd"> winget</span>

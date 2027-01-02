@@ -2002,6 +2002,11 @@ button {
   letter-spacing: 0.02em;
 }
 
+.dl-terminal-bar-spacer {
+  width: 42px;
+  flex-shrink: 0;
+}
+
 .dl-terminal-copy-btn {
   display: inline-flex;
   align-items: center;
@@ -2028,7 +2033,7 @@ button {
 }
 
 .dl-terminal-body {
-  padding: 20px 18px;
+  padding: 14px 18px 16px 18px;
   overflow-x: auto;
 }
 
@@ -2069,7 +2074,7 @@ button {
 .dl-terminal-alt {
   background-color: #1C1815;
   border-top: 1px solid #2F2A24;
-  padding: 13px 18px 15px 18px;
+  padding: 14px 18px 16px 18px;
 }
 
 .dl-terminal-alt-header {
@@ -2092,6 +2097,10 @@ button {
 .dl-terminal-alt-label svg {
   color: #F59E0B;
   flex-shrink: 0;
+}
+
+.dl-terminal-default-label svg {
+  color: #60A5FA;
 }
 
 .dl-terminal-cmd-alt {
@@ -3160,11 +3169,11 @@ button {
   }
 
   .dl-terminal-body {
-    padding: 16px 14px;
+    padding: 13px 14px 15px 14px;
   }
 
   .dl-terminal-alt {
-    padding: 12px 14px 14px 14px;
+    padding: 13px 14px 15px 14px;
   }
 
   .dl-terminal-cmd {
