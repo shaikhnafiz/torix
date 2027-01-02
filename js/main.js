@@ -286,6 +286,62 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   // -------------------------------------------------------------------------
+  // 3b. WinGet CLI Command 1-Click Copy (Hero & Download Section)
+  // -------------------------------------------------------------------------
+  const copyTextToClipboard = async (text) => {
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(text);
+      return;
+    }
+    const tempTextarea = document.createElement('textarea');
+    tempTextarea.value = text;
+    tempTextarea.setAttribute('readonly', '');
+    tempTextarea.style.position = 'fixed';
+    tempTextarea.style.left = '-9999px';
+    document.body.appendChild(tempTextarea);
+    tempTextarea.select();
+    document.execCommand('copy');
+    document.body.removeChild(tempTextarea);
+  };
+
+  const initWinGetCopy = () => {
+    const WINGET_CMD = 'winget install ShaikhMohammadNafiz.ToriX';
+    const buttons = [
+      {
+        btn: document.getElementById('hero-winget-copy-btn'),
+        labelSelector: '.hero-winget-copy-label'
+      },
+      {
+        btn: document.getElementById('download-winget-copy-btn'),
+        labelSelector: '.download-winget-copy-label'
+      }
+    ];
+
+    buttons.forEach(({ btn, labelSelector }) => {
+      if (!btn) return;
+      const labelEl = btn.querySelector(labelSelector);
+      const originalLabel = labelEl ? labelEl.textContent : 'Copy';
+      let resetTimer = null;
+
+      btn.addEventListener('click', async () => {
+        try {
+          await copyTextToClipboard(WINGET_CMD);
+          btn.classList.add('copied');
+          if (labelEl) labelEl.textContent = 'Copied!';
+
+          if (resetTimer) clearTimeout(resetTimer);
+          resetTimer = setTimeout(() => {
+            btn.classList.remove('copied');
+            if (labelEl) labelEl.textContent = originalLabel;
+          }, 2200);
+        } catch (err) {
+          console.error('Failed to copy WinGet command:', err);
+        }
+      });
+    });
+  };
+
+  // -------------------------------------------------------------------------
   // 4. Pre-Download Fair Use Confirmation Modal
   // -------------------------------------------------------------------------
   const initDownloadModal = () => {
@@ -456,6 +512,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initGitHubStars();
   initLatestRelease();
   initChecksumCopy();
+  initWinGetCopy();
   initDownloadModal();
   initLegalModal();
   initNavigation();

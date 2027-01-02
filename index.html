@@ -76,7 +76,7 @@
     rel="stylesheet">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="./css/style.css?v=1.0.2">
+  <link rel="stylesheet" href="./css/style.css?v=1.0.3">
 </head>
 
 <body id="top">
@@ -237,10 +237,8 @@
             <!-- Primary Windows Download CTA (Triggers Fair Use Confirmation Modal) -->
             <a href="https://github.com/shaikhnafiz/torix/releases/download/v1.0.2/ToriX-Setup-1.0.2.exe"
               class="btn-primary-windows" id="hero-download-btn" data-download-trigger="windows">
-              <!-- Windows Metro SVG Icon -->
-              <svg class="btn-icon-win" viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-13.051-1.802" />
+              <svg class="hero-os-icon btn-icon-win" width="22" height="22" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true">
+                <path d="M2 3.5L11 2.2V11.2H2V3.5ZM12.2 2L22 0.5V11.2H12.2V2ZM2 12.4H11V21.5L2 20.2V12.4ZM12.2 12.4H22V23.5L12.2 22V12.4Z"/>
               </svg>
               <span>Download for Windows</span>
               <span class="btn-version-pill" id="hero-version-pill">v1.0.2</span>
@@ -248,10 +246,8 @@
 
             <!-- macOS Coming Soon Pill -->
             <div class="btn-macos-coming-soon" title="macOS / Apple Silicon support is currently in active development">
-              <!-- Apple SVG Icon -->
-              <svg class="apple-icon" viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.62-.75 1.04-1.8 0.92-2.85-.9.04-1.99.6-2.63 1.35-.57.65-1.07 1.72-.94 2.74 1 .08 2.03-.49 2.65-1.24z" />
+              <svg class="hero-os-icon btn-icon-apple" width="26" height="26" viewBox="2 0 20 24" fill="#3F3F46" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94 1-3.07-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1.01 2.96 1.07.08 2.16-.53 2.83-1.34z"/>
               </svg>
               <span>macOS Edition</span>
               <span class="coming-soon-tag">Coming Soon</span>
@@ -265,6 +261,37 @@
             <span>139.39 MB Installer</span>
             <span class="dot-sep"></span>
             <span>Bundled yt-dlp &amp; FFmpeg</span>
+          </div>
+
+          <!-- WinGet Command (Clean Borderless Inline Row) -->
+          <div class="hero-winget-inline" aria-label="Install via Windows Package Manager">
+            <svg class="hero-winget-win-logo" width="16" height="16" viewBox="0 0 23 23" aria-hidden="true">
+              <rect x="0"  y="0"  width="11" height="11" fill="#F25022"/>
+              <rect x="12" y="0"  width="11" height="11" fill="#7FBA00"/>
+              <rect x="0"  y="12" width="11" height="11" fill="#00A4EF"/>
+              <rect x="12" y="12" width="11" height="11" fill="#FFB900"/>
+            </svg>
+            <code class="hero-winget-cmd">
+              <span class="hero-winget-cmd-name">winget</span>
+              <span class="hero-winget-cmd-args">install ShaikhMohammadNafiz.ToriX</span>
+            </code>
+            <button
+              class="hero-winget-copy-btn"
+              id="hero-winget-copy-btn"
+              aria-label="Copy WinGet install command to clipboard"
+              tabindex="0"
+            >
+              <!-- Copy icon -->
+              <svg class="winget-copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              <!-- Check icon (shown on copied state) -->
+              <svg class="winget-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span class="hero-winget-copy-label">Copy</span>
+            </button>
           </div>
         </div>
       </div>
@@ -1007,27 +1034,152 @@
             advertisements, and maximum quality.
           </p>
 
-          <div class="hero-cta-buttons" style="justify-content: center;">
-            <!-- Primary Download Button (Triggers Fair Use Confirmation Modal) -->
-            <a href="https://github.com/shaikhnafiz/torix/releases/download/v1.0.2/ToriX-Setup-1.0.2.exe"
-              class="btn-primary-windows" id="bottom-download-btn" data-download-trigger="windows">
-              <svg class="btn-icon-win" viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-13.051-1.802" />
-              </svg>
-              <span id="bottom-download-label">Download ToriX-Setup-1.0.2.exe</span>
-              <span class="btn-version-pill" id="bottom-size-pill">139.39 MB</span>
-            </a>
+          <!-- Zigzag Install Layout: Row 1 — Installer, Row 2 — WinGet -->
+          <div class="dl-zigzag-wrapper">
 
-            <a href="https://github.com/shaikhnafiz/torix/releases" target="_blank" rel="noopener noreferrer"
-              class="btn-macos-coming-soon" style="cursor: pointer;">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
-                <path
-                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
-              </svg>
-              <span>GitHub Releases Page</span>
-            </a>
-          </div>
+            <!-- ── ROW 1 — Installer Download (Text Left · Action Right) ── -->
+            <div class="dl-row dl-row-installer">
+
+              <!-- Left: Title + badges -->
+              <div class="dl-row-text">
+                <div class="dl-row-title-group">
+                  <h3 class="dl-row-title">Installer Download</h3>
+                  <span class="dl-recommended-badge">Recommended</span>
+                </div>
+                <p class="dl-row-desc">One-click Windows Setup Wizard with zero external dependencies.</p>
+                <div class="dl-trust-badges">
+                  <span class="dl-trust-badge">
+                    <!-- Windows logo 4-color mini -->
+                    <svg width="13" height="13" viewBox="0 0 23 23" aria-hidden="true">
+                      <rect x="0"  y="0"  width="11" height="11" fill="#F25022"/>
+                      <rect x="12" y="0"  width="11" height="11" fill="#7FBA00"/>
+                      <rect x="0"  y="12" width="11" height="11" fill="#00A4EF"/>
+                      <rect x="12" y="12" width="11" height="11" fill="#FFB900"/>
+                    </svg>
+                    Windows 10 / 11 &nbsp;64-bit
+                  </span>
+                </div>
+              </div>
+
+              <!-- Right: CTA button + secondary link -->
+              <div class="dl-row-action">
+                <div class="dl-action-button-row">
+                  <!-- Authentic 4-color Windows 11 logo badge (matches Row 2 badge dimensions & icon scale) -->
+                  <span class="dl-installer-logo-wrap" aria-hidden="true">
+                    <svg width="28" height="28" viewBox="0 0 23 23">
+                      <rect x="0"  y="0"  width="11" height="11" fill="#F25022"/>
+                      <rect x="12" y="0"  width="11" height="11" fill="#7FBA00"/>
+                      <rect x="0"  y="12" width="11" height="11" fill="#00A4EF"/>
+                      <rect x="12" y="12" width="11" height="11" fill="#FFB900"/>
+                    </svg>
+                  </span>
+                  <a
+                    href="https://github.com/shaikhnafiz/torix/releases/download/v1.0.2/ToriX-Setup-1.0.2.exe"
+                    class="btn-primary-windows dl-btn-full"
+                    id="bottom-download-btn"
+                    data-download-trigger="windows"
+                  >
+                    <span id="bottom-download-label">Download ToriX-Setup-1.0.2.exe</span>
+                    <span class="btn-version-pill" id="bottom-size-pill">139.39 MB</span>
+                  </a>
+                </div>
+                <a
+                  href="https://github.com/shaikhnafiz/torix/releases"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="dl-releases-link"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14" aria-hidden="true">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                  All Releases on GitHub
+                </a>
+              </div>
+            </div><!-- /.dl-row-installer -->
+
+            <!-- ── Horizontal OR Divider ── -->
+            <div class="dl-or-divider" aria-hidden="true">
+              <span class="dl-or-pill">OR</span>
+            </div>
+
+            <!-- ── ROW 2 — WinGet CLI (Terminal Left · Info Right — zigzag flip) ── -->
+            <div class="dl-row dl-row-winget">
+
+              <!-- Left: Dark terminal window -->
+              <div class="dl-terminal-box">
+                <!-- Terminal chrome bar -->
+                <div class="dl-terminal-bar">
+                  <span class="dl-terminal-dots" aria-hidden="true">
+                    <span class="dl-dot dl-dot-red"></span>
+                    <span class="dl-dot dl-dot-yellow"></span>
+                    <span class="dl-dot dl-dot-green"></span>
+                  </span>
+                  <span class="dl-terminal-label">Windows Terminal</span>
+                  <button
+                    class="dl-terminal-copy-btn download-winget-copy-btn"
+                    id="download-winget-copy-btn"
+                    aria-label="Copy WinGet install command to clipboard"
+                    tabindex="0"
+                  >
+                    <svg class="winget-copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="13" height="13" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                    </svg>
+                    <svg class="winget-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                    <span class="download-winget-copy-label">Copy</span>
+                  </button>
+                </div>
+                <!-- Syntax-highlighted command body -->
+                <div class="dl-terminal-body">
+                  <code class="dl-terminal-cmd" id="download-winget-cmd-text">
+                    <span class="dl-syn-prompt">PS &gt;</span>
+                    <span class="dl-syn-cmd"> winget</span>
+                    <span class="dl-syn-action"> install</span>
+                    <span class="dl-syn-pkg"> ShaikhMohammadNafiz.ToriX</span>
+                  </code>
+                </div>
+              </div>
+
+              <!-- Right: Windows logo header + 3-step guide -->
+              <div class="dl-row-winget-info">
+                <div class="dl-winget-header">
+                  <!-- Authentic 4-color Windows 11 logo -->
+                  <span class="dl-winget-logo-wrap" aria-hidden="true">
+                    <svg width="28" height="28" viewBox="0 0 23 23">
+                      <rect x="0"  y="0"  width="11" height="11" fill="#F25022"/>
+                      <rect x="12" y="0"  width="11" height="11" fill="#7FBA00"/>
+                      <rect x="0"  y="12" width="11" height="11" fill="#00A4EF"/>
+                      <rect x="12" y="12" width="11" height="11" fill="#FFB900"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <h3 class="dl-winget-title">Windows Package Manager</h3>
+                    <span class="dl-winget-subtitle">WinGet CLI — For developers &amp; power users</span>
+                  </div>
+                </div>
+
+                <!-- 3-step numbered guide -->
+                <ol class="dl-winget-steps" aria-label="WinGet installation steps">
+                  <li class="dl-winget-step">
+                    <span class="dl-winget-step-num">1</span>
+                    <span>Open <strong>Windows Terminal</strong> or <strong>PowerShell</strong>.</span>
+                  </li>
+                  <li class="dl-winget-step">
+                    <span class="dl-winget-step-num">2</span>
+                    <span>Paste and run the command shown on the left.</span>
+                  </li>
+                  <li class="dl-winget-step">
+                    <span class="dl-winget-step-num">3</span>
+                    <span>WinGet automatically downloads and installs ToriX.</span>
+                  </li>
+                </ol>
+              </div>
+
+            </div><!-- /.dl-row-winget -->
+
+          </div><!-- /.dl-zigzag-wrapper -->
 
           <!-- Static Fair Use Notice Callout Block -->
           <div class="fair-use-callout">
@@ -1236,7 +1388,7 @@
   </div>
 
   <!-- Application Scripts -->
-  <script src="./js/main.js?v=1.0.2"></script>
+  <script src="./js/main.js?v=1.0.3"></script>
 </body>
 
 </html>
