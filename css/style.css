@@ -2099,10 +2099,6 @@ button {
   flex-shrink: 0;
 }
 
-.dl-terminal-default-label svg {
-  color: #60A5FA;
-}
-
 .dl-terminal-cmd-alt {
   font-size: 0.8rem;
   line-height: 1.55;
